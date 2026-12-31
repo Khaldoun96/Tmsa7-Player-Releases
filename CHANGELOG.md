@@ -1,5 +1,28 @@
 # Release notes
 
+## v2027.01.01-1 · Faster playlists and more reliable playback
+
+This update covers all six editions. Keep your existing installation and update it in place.
+
+- Large M3U playlists load in smaller steps so you can keep navigating. More playlists retain their channel groups.
+- Search handles accents and Arabic text more consistently. The programme guide can match a unique channel name when a playlist lacks a guide ID.
+- Xtream and Stalker playback handles more stream links and slow responses. The player stops requesting duplicate pages from a portal.
+- Windows uses the system TLS settings for the native streaming helper.
+- Samsung and LG ignore late responses after you switch channels and preserve your pause. Android TV and Fire TV handle playback changes and standby more reliably.
+- Android phones keep your scroll position when you change a favourite. Fire TV can show what's on now and next when guide data is available.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.22 | 1.7.35 | 1.4.19 | 1.2.14 | 2.10.19 | 1.0.22 |
+
+**How to update**
+
+- **Windows and Android devices** — Open Settings, check for updates and confirm installation when prompted. Windows builds are self-signed.
+- **Samsung** — From 1.7.34, use the update button in Settings to open TV-Store if installed. Its catalog can take time to refresh. Keep the same signing certificate. [Samsung guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md#update-an-existing-copy)
+- **LG** — Use the QR code in Settings to download the IPK. Install it with an active Developer Mode session. [LG guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md)
+
+[All downloads and installation guides](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads)
+
 ## v2026.12.31-19 · Open TV-Store from Samsung Settings
 
 **Samsung TV only · 1.7.34**
