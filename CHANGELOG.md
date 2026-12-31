@@ -1,5 +1,17 @@
 # Release notes
 
+## v2026.12.31-16 · The phone design on TV and desktop
+
+The home screen on Windows and TVs now matches Android mobile. It uses the same icons, gradients and shorter captions, with a separate focus outline for TV remotes. Sign-in and Settings follow the phone palette. The mobile app is unchanged and the same 1.2.12 APK is included for convenience.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.20 | 1.7.32 | 1.4.17 | 1.2.12 | 2.10.17 | 1.0.20 |
+
+**Windows, Android and Fire TV** — Check for updates in Settings and confirm installation when prompted.
+
+**Samsung and LG** — Follow the [Samsung guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md) or the [LG guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md). If you already use TV-Store, open it and use its upload page on your phone or computer to send the Samsung WGT. Close Apps2Samsung before confirming on the TV. Keep your existing signing certificate and cancel any prompt to uninstall.
+
 ## v2026.12.31-15 · A lighter home screen
 
 The familiar four cards are back, with crisp vector icons and the original colors for each platform. Live TV now uses a broadcast symbol across all six apps. We removed the large artwork and animated lift so the TV has less to draw when you move between cards.
