@@ -1,44 +1,44 @@
 # Android TV and Google TV
 
-**Android TV 6 or later.** You need the TV edition for remote controls. For an Amazon device, use [Fire TV](fire-tv.md).
+**Android TV 6 or later** · For TVs and streaming boxes with a remote. [Fire TV](fire-tv.md) and [Android phones and tablets](android.md) use different installers.
 
-## Send from your Android phone
+## Install with your remote
 
-1. **[Download the Android TV APK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android-tv.apk)** on your phone. Save it for the TV.
-2. Connect both devices to the same Wi-Fi and install [Send files to TV by Yablio](https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv) on both.
-3. Choose **Receive** on the TV, then **Send** on the phone. Pick the APK and your TV.
-4. Open the received file on the TV and choose **Install → Open**. [Add your first source](../SETUP.md).
+1. On the TV, open Google Play and install [Downloader by AFTVnews](https://play.google.com/store/apps/details?id=com.esaba.downloader).
+2. Open **Downloader → Home**. Enter **3431916** in the address field and select **Go**.
+3. Wait for the GitHub download. The file is **Tmsa7-Player-android-tv.apk**. Cancel if you see a different app or a request for account details.
+4. Choose **Install** or, if you already have the player, **Update**. Then choose **Open**.
 
-If asked, allow the receiving app to install unknown apps temporarily. Restore that permission after the attempt. Keep security checks on.
-
-<details>
-<summary><strong>Use a computer and USB drive instead</strong></summary>
-
-Download the same Android TV APK on the computer. Copy it to a USB drive, eject it and plug it into the TV. If the TV asks to format the drive, cancel. Use a TV file manager to open the APK and follow step 4.
-
-</details>
+The code downloads the latest TV edition. When the player opens, [add your own source](../SETUP.md). No activation code is needed.
 
 <details>
-<summary><strong>TV missing or file won’t open</strong></summary>
+<summary><strong>Android asks for permission to install</strong></summary>
 
-- Check that the TV is waiting in **Receive** and both devices are on your home network. Guest Wi-Fi can isolate devices.
-- Look in **Downloads** using a TV file manager. If prompted, check **Settings → Apps → Special app access → Install unknown apps**. Older TVs may use **Security & restrictions**.
-- A warning about a harmful app or a device policy is a reason to stop.
+Choose **Settings** when prompted. On Android 8 and later, allow only the app opening the APK, such as Downloader. You can usually find it under **Settings → Apps → Special app access → Install unknown apps**. Older TVs may use **Security & restrictions → Unknown sources**.
+
+Return to the file and select **Install**. Restore the original permission afterward, even if installation fails. Keep Play Protect on. Stop if your TV reports a harmful file or blocks installation by policy.
 
 [Android installation permissions](https://developer.android.com/distribute/marketing-tools/alternative-distribution)
 
 </details>
 
-<details>
-<summary><strong>Updates and installation warnings</strong></summary>
+## If Downloader is unavailable
 
-Install this edition once over the first release. Future APKs download automatically on unmetered connections. Open **Settings** in the player to check now or choose **Download update** on a metered connection. Select **Install update** when ready. If your device requests permission to install from this app, review it and return to the player. Select **Install update** again to open the system installer. You can revoke the permission afterward. If the device does not offer that option, use the download link above.
+**[Download the Android TV APK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android-tv.apk)** on a phone or computer. Transfer it using either method below, then open the file **on the TV**.
 
-Open the newer APK for the same device and choose **Update**. Stop if your device blocks installation or reports a harmful file. If the signatures differ, keep the current installation until you can restore your profiles. Uninstalling may erase local data.
+- **Android phone** — Install [Send files to TV by Yablio](https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv) on both devices. Use the same Wi-Fi. Select **Receive** on the TV, then **Send** on the phone. Choose the APK and your TV. If the TV is missing, check that neither device is on a guest network.
+- **Computer and USB drive** — Copy the APK to the drive, eject it and plug it into the TV. Cancel any request to format the drive. Open the APK with a TV file manager.
 
-[Android update requirements](https://developer.android.com/google/play/app-updates)
+Look in **Downloads** or on the USB drive if the file did not open. Choose **Install → Open** and [add your own source](../SETUP.md).
 
-</details>
+## Updates
+
+Open **Settings → Check for updates** in Tmsa7 Player. The APK downloads automatically on an unmetered connection. On a metered connection, choose **Download update** first.
+
+1. Select **Install update**. If the device asks for installation permission, allow it for Tmsa7 Player, return to the player and select **Install update** again.
+2. Choose **Update** in the system installer. Restore any temporary permissions afterward.
+
+If you only see **On GitHub**, use the [Downloader code](#install-with-your-remote) again or open the latest Android TV APK and choose **Update**. Keep your existing copy if the device reports a [signature mismatch](https://developer.android.com/google/play/app-updates) or asks you to uninstall. Removing the app can erase profiles.
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
@@ -46,4 +46,4 @@ Open the newer APK for the same device and choose **Update**. Stop if your devic
 
 [![Android TV home screen with sample data](../assets/android-tv.jpg)](../assets/android-tv.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.

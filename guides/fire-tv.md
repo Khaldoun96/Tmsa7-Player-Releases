@@ -1,6 +1,6 @@
 # Amazon Fire TV
 
-Check **Settings → My Fire TV → About**. Use this installer on **Fire OS 6 or later**. Devices running Vega OS cannot install APKs.
+Check **Settings → My Fire TV → About**. Use this installer on **Fire OS 6 or later**. Devices running Vega OS cannot install APKs. The Android TV Downloader code points to a different edition.
 
 ## Send from your Android phone
 
@@ -13,7 +13,11 @@ If asked, allow installation for the receiving app only for this step. Restore t
 <details>
 <summary><strong>Use Downloader directly on Fire TV</strong></summary>
 
-If your model supports [Downloader by AFTVnews](https://www.aftvnews.com/downloader/), install it from the Amazon Appstore. On your phone or computer, copy the address of the Fire TV APK link above. Enter that address in Downloader on the TV and choose **Go**. Open the downloaded APK and select **Install**.
+If your model supports [Downloader by AFTVnews](https://www.aftvnews.com/downloader/), install it from the Amazon Appstore. In Downloader, enter the address below and choose **Go**. Check that the download is **Tmsa7-Player-fire-tv.apk**, then select **Install → Open** and [add your first source](../SETUP.md). Restore any temporary installation permission afterward.
+
+```text
+https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-fire-tv.apk
+```
 
 </details>
 
@@ -28,16 +32,14 @@ If your model supports [Downloader by AFTVnews](https://www.aftvnews.com/downloa
 
 </details>
 
-<details>
-<summary><strong>Updates and installation warnings</strong></summary>
+## Updates
 
-Install this edition once over the first release. Future APKs download automatically on unmetered connections. Open **Settings** in the player to check now or choose **Download update** on a metered connection. Select **Install update** when ready. If your device requests permission to install from this app, review it and return to the player. Select **Install update** again to open the system installer. You can revoke the permission afterward. If the device does not offer that option, use the download link above.
+Open **Settings → Check for updates** in Tmsa7 Player. The APK downloads automatically on an unmetered connection. On a metered connection, choose **Download update** first.
 
-Open the newer APK for the same device and choose **Update**. Stop if your device blocks installation or reports a harmful file. If the signatures differ, keep the current installation until you can restore your profiles. Uninstalling may erase local data.
+1. Select **Install update**. If the device asks for installation permission, allow it for Tmsa7 Player, return to the player and select **Install update** again.
+2. Choose **Update** in the system installer. Restore any temporary permissions afterward.
 
-[Android update requirements](https://developer.android.com/google/play/app-updates)
-
-</details>
+If you only see **On GitHub**, open the latest **Fire TV APK** from the link above and choose **Update**. Keep your existing copy if the device reports a [signature mismatch](https://developer.android.com/google/play/app-updates) or asks you to uninstall. Removing the app can erase profiles.
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
@@ -45,4 +47,4 @@ Open the newer APK for the same device and choose **Update**. Stop if your devic
 
 [![Fire TV home screen with sample data](../assets/fire-tv.jpg)](../assets/fire-tv.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.

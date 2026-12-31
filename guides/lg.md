@@ -1,36 +1,30 @@
 # LG Smart TV
 
-**webOS with LG Developer Mode.** Connect the TV and your computer or Android phone to the same home network.
+**webOS with LG Developer Mode** · Use a computer or an Android phone on the same home network as your TV.
+
+## Set up the TV
 
 1. **[Download the LG IPK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-lg.ipk)** on your computer or Android phone.
 2. On the TV, install **Developer Mode** from LG’s app store. Sign in with a free [LG developer account](https://webostv.developer.lge.com/).
-3. Turn on **Dev Mode Status**. After the TV restarts, reopen Developer Mode and switch on **Key Server**. Leave the screen open.
-4. On your computer, open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add the TV in **Developer Mode** using its IP address and passphrase. For Android, use the phone steps below instead.
-5. Select **Apps → Install** and choose the IPK. Start **Tmsa7 Player** on the TV and [add your first source](../SETUP.md).
+3. Turn on **Dev Mode Status**. After the TV restarts, reopen Developer Mode and switch on **Key Server**. Leave this screen open for pairing. Keep the passphrase private.
 
-> **Keep the app installed.** In Developer Mode, check **Remain Session** and select **EXTEND** while online, before the session expires. LG can remove installed apps when Developer Mode ends.
+## Install from one device
 
-### Updates
+- **Computer** — Open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add the TV in **Developer Mode** using its IP address and passphrase. Choose **Apps → Install** and select **Tmsa7-Player-lg.ipk**.
+- **Android phone** — Open [Aphanes webOS Dev Mode Manager](https://github.com/symonxdd/aphanes/releases). Add the TV using its IP address and case-sensitive passphrase. Choose the option to install a local IPK and select **Tmsa7-Player-lg.ipk**. Restore any temporary installation permission on the phone.
 
-Install this build once using the steps above. Future versions are detected automatically. When a new file is available, select **Settings → Download update** and scan the QR code with a phone. It opens the public GitHub download for this TV. You can also use the link above on a computer. Use the same Developer Mode installation steps to finish.
+After installation, open **Tmsa7 Player** on the TV and [add your first source](../SETUP.md). You can disconnect the phone or computer.
 
-<details>
-<summary><strong>Install from an Android phone instead of a computer</strong></summary>
+> **Keep the app installed.** Leave Developer Mode on. Check **Remain Session** and select **EXTEND** while online, before the timer runs out. LG can remove the app and saved profiles when the session ends.
 
-After step 3, open [Aphanes webOS Dev Mode Manager](https://github.com/symonxdd/aphanes/releases) on your phone. Add the TV using its IP address and case-sensitive passphrase. Choose the option to install a local IPK, select your download and wait for confirmation. Restore any temporary phone installation permission. Launch Tmsa7 Player on the TV.
+## Updates
 
-</details>
+The player checks GitHub automatically. When an update is available, choose **Settings → Download update** and scan the QR code with a phone, or use the IPK link above on a computer. [Install the new IPK](#install-from-one-device) over your existing copy. Updating the player does not renew Developer Mode.
 
-<details>
-<summary><strong>Pairing, session renewal and updates</strong></summary>
-
-- Keep your passphrase private. If pairing fails, reopen Developer Mode, switch **Key Server** on again and check the TV’s current IP address.
-- You can disconnect the phone or computer after installation. Keep Developer Mode on and set a reminder to extend the session.
-- To update, install the new IPK over the existing app. An update does not renew Developer Mode. If the session has expired, re-enable Developer Mode and reinstall if necessary. Saved profiles may be lost.
+- **Pairing failed?** Reopen Developer Mode, switch **Key Server** on again and check the TV’s current IP address.
+- **Session expired?** Re-enable Developer Mode and reinstall the player if it disappeared.
 
 [LG pairing and renewal instructions](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app)
-
-</details>
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
@@ -38,4 +32,4 @@ After step 3, open [Aphanes webOS Dev Mode Manager](https://github.com/symonxdd/
 
 [![LG TV home screen with sample data](../assets/lg.jpg)](../assets/lg.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.

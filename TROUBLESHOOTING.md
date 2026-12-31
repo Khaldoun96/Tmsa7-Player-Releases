@@ -1,5 +1,7 @@
 # Troubleshooting
 
+[Installation](#what-if-installation-fails-or-the-app-disappears) · [Updates](#how-do-i-check-for-an-update) · [Sign-in](#why-does-sign-in-fail) · [Playback](#why-does-playback-stall-or-show-a-black-screen) · [Windows Live TV](#why-does-live-tv-stay-black-or-keep-reconnecting-on-windows) · [Subtitles](#why-are-subtitles-missing)
+
 ## How do I check for an update?
 
 1. Open **Settings → Check for updates**. The player looks for a version list on GitHub. The check may be unavailable if GitHub is unreachable or the manifest is unavailable.
@@ -22,11 +24,9 @@ Try a second item from the same source. If only one fails, the stream or its for
 
 ## Why does Live TV stay black or keep reconnecting on Windows?
 
-Check the version on the update button. On **2.18.8 or later**, select **Check for updates** and then **Install update** once the download finishes. Version 2.18.7 can only check for updates. Use the [Windows installer](guides/windows.md) once to enable in-app downloads.
+Start with **Settings → Check for updates**. If you only see **On GitHub**, run the [Windows installer](guides/windows.md) once. Early builds could detect an update without downloading it.
 
-Live TV picks a compatible format automatically. The player remembers the last format that worked for each account. If a channel fails, close other streams on the same account and try it again. Signed M3U links keep their original parameters.
-
-On Windows **2.18.17**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step. If all live channels started failing with **TLS** in Windows 2.18.15, update first. Supported streams now use a separate playback ticket automatically and preserve your original HTTP port.
+Live TV chooses a format automatically and remembers what worked for each account. Close other streams on the same account and retry. If playback still fails, hover over the error beside the channel name. Note the short code and the step where playback stopped.
 
 - **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
 - **HTTP 459 COUNTRY** indicates an explicit location restriction returned by the service. Playback settings cannot change access permissions. Ask the provider whether the stream is available for your connection.
@@ -35,9 +35,17 @@ On Windows **2.18.17**, hover over the error beside the channel name for more de
 - **HTTP 429** means the server is limiting requests. Wait before trying again.
 - **DNS, NETWORK, PROXY or TIMEOUT** indicates a connection problem. Check whether other channels or networks behave differently.
 - **TLS or ACCESS_DENIED** indicates a secure connection or access problem. Keep certificate checks and Windows security protections enabled.
-- **HTTPS-CREDENTIALS** means the player stopped a redirect that might expose account details. **HOST** means the server changed, **PORT** means the service port changed and **ENCODING** means the player could not safely interpret the link. All six players can automatically try more paths on the original provider for eligible Xtream channels. Samsung and LG may display a general playback error when the TV hides the redirect. Windows, Android and Fire TV can use eligible provider-issued tickets for redirected channels. Samsung and LG can use independent HTTPS tickets from the channel list. If the service requires a password on an unrelated server, ask for a standalone playback link. Signing in again may still reach the same redirect. **HTTPS-DESTINATION** indicates a restricted address. **HTTPS-LOOP**, **HTTPS-CHAIN** and **HTTPS-POLICY** indicate a loop, restricted redirect chain or disallowed request type. Keep your original URL and request an end-to-end HTTPS stream if needed.
-- **HTTPS** means a secure request led to an HTTP destination the player could not follow safely. Eligible live media redirects work automatically. Keep your original account URL and ask your provider for an HTTPS feed if the error continues.
+- **HTTPS-CREDENTIALS** means a redirect could expose your sign-in details. **HOST** indicates a different server, **PORT** a different service port and **ENCODING** a link the player could not safely interpret. Ask your provider for a standalone HTTPS playback link.
+- **HTTPS-DESTINATION** indicates a restricted address. **HTTPS-LOOP**, **HTTPS-CHAIN** and **HTTPS-POLICY** indicate a loop, restricted redirect chain or disallowed request type.
+- **HTTPS** means a secure request led to an HTTP destination the player could not follow safely. Keep your original account URL and ask your provider for an HTTPS feed if the error continues.
 - **FORMAT or DECODE** indicates that the player could not read or decode the media. Check whether your provider offers an alternative format.
+
+<details>
+<summary>What does the player try automatically?</summary>
+
+All six editions can try other paths on the original provider for eligible Xtream channels. Windows, Android and Fire TV can use eligible provider-issued playback tickets. Samsung and LG can use independent HTTPS tickets from the channel list and may show a general playback error when the TV hides a redirect. Signed M3U links keep their original parameters.
+
+</details>
 
 For support, include the app version, the short code and whether other channels work. Keep stream URLs, credentials and provider details private.
 
@@ -47,9 +55,10 @@ Check the player’s subtitle menu for a built-in track. Availability depends on
 
 ## What if installation fails or the app disappears?
 
-- [Samsung](guides/samsung.md) — For direct installation, set **Host PC IP** to the installer device’s address. For [TV-Store](guides/samsung.md#optional-tv-store-setup), arm it first, then switch to `127.0.0.1` and restart the TV. If an update asks to remove the app, cancel and [check your certificate and settings](guides/samsung.md#keep-your-accounts-when-updating).
+- [Samsung](guides/samsung.md) — For direct installation, set **Host PC IP** to the installer device’s address. For [TV-Store](guides/samsung.md#optional-tv-store-setup), arm it first, then switch to `127.0.0.1` and restart the TV. For **SDB_BUSY** or **NO_UPLOAD**, follow the [TV-Store transfer steps](guides/samsung.md#manual-wgt-installation). If an update asks to remove the app, cancel and [check your certificate and settings](guides/samsung.md#keep-your-accounts-when-updating).
 - [LG](guides/lg.md) — Check the Developer Mode timer. Press **EXTEND** while time remains. If the session has expired and the app disappeared, re-enable Developer Mode and reinstall.
-- **Android or Fire TV** — Check the APK edition. Fire TV models running Vega OS cannot use APKs. If a debug build is already installed, its signature may conflict with the release build.
+- [Android TV and Google TV](guides/android-tv.md#install-with-your-remote) — Enter the code in **Downloader → Home**. If the download stalls or Downloader is unavailable, [transfer the TV APK by phone or USB](guides/android-tv.md#if-downloader-is-unavailable).
+- [Android phones](guides/android.md) and [Fire TV](guides/fire-tv.md) — Check the APK edition. Fire TV models running Vega OS cannot use APKs. If a debug build is already installed, its signature may conflict with the release build.
 - [Windows](guides/windows.md) — Choose the x64 EXE on a compatible PC. This build uses a self-signed test certificate. If Windows blocks it or warns about the publisher, stop. Keep Windows security protections enabled.
 
 ## What if a checksum is wrong?

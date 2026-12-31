@@ -2,9 +2,11 @@
 
 **Tizen 5.0 or later** · Free · Bring your own playlist or account
 
-[Download the Samsung WGT](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt) · [Get Apps2Samsung](https://apps2samsung.com/) · [Update an existing copy](#update-an-existing-copy) · [Optional TV-Store setup](#optional-tv-store-setup)
+**TV-Store already set up?** Open it on the TV, search for **Tmsa7 Player** and select **Install** or **Update**. If it shows **Installed**, compare the version with [Downloads](../README.md#downloads).
 
-Use an Android phone or computer on the same home network as your TV. The phone or computer can be turned off after installation. Download only **Tmsa7-Player-samsung.wgt** for your TV. Leave it intact, even if your device offers to extract it.
+**First time?** Start with [Apps2Samsung](https://apps2samsung.com/) on an Android phone or computer connected to the same home network as your TV. Tmsa7 Player is listed in the [Apps2Samsung community catalog](https://github.com/Apps2Samsung/tizen-community-packages). You can install it there without downloading a file yourself.
+
+[Update an existing copy](#update-an-existing-copy) · [Optional TV-Store setup](#optional-tv-store-setup) · [Manual WGT installation](#manual-wgt-installation)
 
 ## First installation
 
@@ -12,7 +14,7 @@ Use an Android phone or computer on the same home network as your TV. The phone 
 2. **Enable Developer Mode.** On the TV, open **Home → Apps** and enter **12345** using the remote or on-screen number pad. If needed, open **App Settings** first. Turn Developer Mode on, enter the **phone or computer’s IP** in **Host PC IP**, then confirm. Restart the TV by holding the remote’s power button until the Samsung logo appears.
 3. **Connect.** Select your TV in Apps2Samsung. Check the model if several TVs appear. If it is missing, check that both devices are on the same home network and try **Add TV by IP** with the **TV’s IP**.
 4. **[Set the three switches below](#keep-your-accounts-when-updating)** in Apps2Samsung before installing.
-5. **Choose Install → Install a file** and select the WGT you downloaded. The file starts unsigned. Choose Samsung signing and follow the sign-in prompt the first time. Apps2Samsung signs the package for your TV. You can reuse the saved certificate while it is valid and covers this TV.
+5. **Find Tmsa7 Player** in the Apps2Samsung catalog and select **Install**. Follow the Samsung sign-in prompt to create a signing certificate for your TV. Apps2Samsung can reuse it while it is valid and covers this TV. If the app is missing, use the [manual WGT option](#manual-wgt-installation).
 6. On the TV, open **Apps → Tmsa7 Player** and [add your own source](../SETUP.md). The player includes no channels or subscriptions.
 
 <details>
@@ -39,27 +41,17 @@ In **Apps2Samsung → Settings → Installing**, use these settings. They apply 
 
 ## Update an existing copy
 
-**Using Apps2Samsung** — Select your TV and check **On the TV**. If the catalog offers **Update** next to Tmsa7 Player, use it. Otherwise download the [latest Samsung WGT](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt) and use **Install → Install a file** again with the same certificate. Check the installed version under **On the TV**.
+Use the same signing identity as before. If you installed the public WGT manually, check for an update before installing another copy. The catalog can recognize it by its app ID.
 
-<details>
-<summary>Save the direct download link in Apps2Samsung</summary>
+- **With TV-Store** — Open the store on your TV, find **Tmsa7 Player** and select **Update**. You can also turn on [automatic updates](#automatic-updates).
+- **With Apps2Samsung** — Select your TV, open **On the TV** and choose **Update** next to Tmsa7 Player if offered.
+- **Inside Tmsa7 Player** — The app checks GitHub about every 12 hours while active. In **Settings**, check now or choose **Download update** when available. Scan the QR code with your phone to download the WGT. [Install the file](#manual-wgt-installation) to finish.
 
-Under **Settings → Installing → Your sources → Add a source**, paste the following address once. Name it **Tmsa7 Player**. Use this direct link because the repository’s release list can show an older file first. If the old version still appears, reopen Apps2Samsung.
-
-```text
-https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt
-```
-
-</details>
-
-**Inside Tmsa7 Player** — The TV app checks GitHub about every 12 hours while active. You can check manually in **Settings**. When an update is available, **Download update** displays a QR code for the file. Apps2Samsung handles signing and installation.
+The catalog can take time to refresh. Compare the **Tizen version** in [Downloads](../README.md#downloads) with the installed version. Some releases only update other devices.
 
 ## Optional TV-Store setup
 
-[TV-Store](https://github.com/Apps2Samsung/TV-Store#setting-it-up) is a separate community app for browsing and updating compatible apps with the TV remote. You can keep using Apps2Samsung alone.
-
-> [!NOTE]
-> [Tmsa7 Player’s catalog submission](https://github.com/Apps2Samsung/tizen-community-packages/pull/559) is under review. Until the app appears in TV-Store, use the WGT steps above. Saving a download link in Apps2Samsung does not publish it in TV-Store.
+[TV-Store](https://github.com/Apps2Samsung/TV-Store#setting-it-up) is a separate community app. Set it up once to install and update apps with the remote. You can also keep using Apps2Samsung alone.
 
 1. With **Host PC IP** still set to your phone or computer, use Apps2Samsung 3.0 or later to install **TV-Store** by **Apps2Samsung** from its catalog. Open it on your TV.
 2. **Use only a TV you trust.** In Apps2Samsung, choose your TV and open **TV-Store → Arm TV-Store**. This copies all signing profiles held by Apps2Samsung, including their private keys, to that TV so it can sign installations. Wait for confirmation before changing the address. If you prefer to keep the keys on your phone or computer, skip this setup.
@@ -69,16 +61,34 @@ https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tms
 
 ### Automatic updates
 
-- **Update apps automatically** checks compatible catalog apps while TV-Store is open. It starts with **All**, including other compatible apps on your TV. To limit updates, open **Choose the apps** and select only the apps you want. If you want only Tmsa7 Player, wait until it appears in the catalog.
+- Turn on **Update apps automatically** to install updates while TV-Store is open. **Choose the apps** defaults to **All**. To update just this player, select only **Tmsa7 Player**.
 - **Update TV-Store automatically** controls the store’s own updates separately.
 - **Update while TV-Store is closed** is experimental and depends on the TV’s firmware. Leave it off for normal use.
 
-Once Tmsa7 Player is in the catalog, a manually installed public WGT can be recognized by its app ID. Use the same signing identity. If the version on the TV is already current, there is no update to install.
+## Manual WGT installation
+
+**[Download the latest Samsung WGT](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt)** on your phone or computer. Keep **Tmsa7-Player-samsung.wgt** intact, even if your device offers to extract it. The download is unsigned. Choose one installer to sign it for your TV.
+
+**Apps2Samsung** — With your TV connected, choose **Install → Install a file**. Select the WGT and use the same Samsung certificate. Check the version under **On the TV** when it finishes.
+
+**TV-Store** — If you have already armed the store, you can [send the WGT from a browser](https://github.com/Apps2Samsung/TV-Store/blob/main/docs/browser.md).
+
+1. Open TV-Store on the TV. Close Apps2Samsung on your phone and computer so the store can use the TV’s developer connection.
+2. On the same trusted home network, scan the file upload QR code in TV-Store **Settings** or open the upload address there. It ends in `/upload`.
+3. Choose **Tmsa7-Player-samsung.wgt** and send it. On the TV, confirm the sender, name and version, then select **Install on this TV**. Cancel any request to remove the existing app.
+
+<details>
+<summary><strong>TV-Store says SDB_BUSY or NO_UPLOAD</strong></summary>
+
+- **SDB_BUSY** — Another phone or computer is using the TV’s developer connection. Close Apps2Samsung or disconnect that session. Leave TV-Store open.
+- **NO_UPLOAD** — The file is no longer waiting. Select **Back to the store**, send the WGT again and use the **new** install prompt.
+
+</details>
 
 <details>
 <summary>How do I reconnect my phone or computer?</summary>
 
-Open TV-Store on the TV, enable **Connect from Apps2Samsung** and use Apps2Samsung 3.2 or later on a trusted device. If TV-Store reports `SDB_BUSY`, close Apps2Samsung on other devices and retry on the TV. To return to direct installation, restore the original **Host PC IP** in Developer Mode and restart the TV.
+Open TV-Store on the TV, enable **Connect from Apps2Samsung** and use Apps2Samsung 3.2 or later on a trusted device. To return to direct installation, restore the original **Host PC IP** in Developer Mode and restart the TV.
 
 </details>
 
@@ -90,4 +100,4 @@ Open TV-Store on the TV, enable **Connect from Apps2Samsung** and use Apps2Samsu
 
 [![Samsung TV home screen with sample data](../assets/samsung.jpg)](../assets/samsung.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.

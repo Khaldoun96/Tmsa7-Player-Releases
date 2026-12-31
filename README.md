@@ -10,10 +10,13 @@ Bring your own media. No Tmsa7 account or activation fee.</p>
 
 ## Downloads
 
-Choose **Get app** for the installer or **Guide** for step-by-step help. Samsung and LG TVs require Developer Mode.
+**[Android TV & Google TV](guides/android-tv.md#install-with-your-remote)** · Enter **3431916** in Downloader by AFTVnews and select **Go**.<br>
+**[Samsung TV](guides/samsung.md)** · Search for **Tmsa7 Player** in Apps2Samsung or TV-Store.
+
+Samsung and LG require Developer Mode. Start with the guide for your TV.
 
 <table>
-<thead><tr><th align="left" width="365">Device</th><th width="242">Setup</th><th width="242">Get&nbsp;app</th></tr></thead>
+<thead><tr><th align="left" width="365">Device</th><th width="242">Guide</th><th width="242">Get&nbsp;app</th></tr></thead>
 <tbody>
 <tr><td><strong>Samsung TV</strong><br>Tizen · 1.7.33</td><td align="center"><a href="guides/samsung.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Samsung TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt"><picture><source media="(max-width: 500px)" srcset="assets/wgt-small.png"><img src="assets/wgt.png" width="94" alt="Download Samsung TV WGT"></picture></a></td></tr>
 <tr><td><strong>LG TV</strong><br>webOS · 1.4.18</td><td align="center"><a href="guides/lg.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="LG TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-lg.ipk"><picture><source media="(max-width: 500px)" srcset="assets/ipk-small.png"><img src="assets/ipk.png" width="94" alt="Download LG TV IPK"></picture></a></td></tr>
@@ -29,7 +32,7 @@ Choose **Get app** for the installer or **Guide** for step-by-step help. Samsung
 <details>
 <summary><strong>Which installer do I need?</strong></summary>
 
-- **Samsung** needs a WGT signed for your TV. The guide covers setup from a phone or computer.
+- **Samsung** can install from the Apps2Samsung catalog or TV-Store. Use the WGT for manual installation. Either tool signs the app for your TV.
 - **LG** needs the IPK and an active Developer Mode session. Extend the session before it expires.
 - **Windows x64** only needs the EXE. Open it from Downloads. This build is self-signed. Stop if Windows blocks setup or warns about the publisher. Keep system protections enabled.
 - **Android** has three distinct APKs. Use Mobile for touch, Android TV for Google TV and Android TV remotes, and Fire TV for Android-based Fire OS. Vega OS cannot install APKs.
@@ -54,9 +57,14 @@ Tmsa7 Player starts with an empty library. You supply your own authorized media.
 
 ## Updates and support
 
-**Coming from the first release?** Install your [edition](#downloads) once over the existing copy. Keep the same installation identity and signing key on Samsung.
+All editions check GitHub automatically. Open **Settings → Check for updates** to check now.
 
-All six editions now check GitHub automatically. Open **Settings** to check immediately or see progress. Windows, Android and Fire TV download a verified installer for your edition and wait for you to select **Install update**. On a metered Android connection, choose **Download update** to start. Samsung and LG show a QR code for the matching file when an update is available. Follow your TV guide to finish.
+- **Windows, Android and Fire TV** download the installer and wait for you to select **Install update**. On a metered Android or Fire TV connection, select **Download update** first.
+- **Samsung** can update through [TV-Store or Apps2Samsung](guides/samsung.md#update-an-existing-copy). **LG** uses [Developer Mode](guides/lg.md#updates). The player’s QR code opens the matching download on your phone.
+
+If you only see **On GitHub**, install the [latest version for your device](#downloads) over your existing copy. Uninstalling can erase your profiles.
+
+### Help
 
 - [Fix a playback or installation problem](TROUBLESHOOTING.md)
 - [Report a bug or suggest a feature](SUPPORT.md)

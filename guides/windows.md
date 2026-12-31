@@ -8,12 +8,17 @@
 
 > This build uses a self-signed certificate. If Windows blocks it or warns about the publisher, stop and wait for a trusted build. Keep SmartScreen and Defender on.
 
-<details>
-<summary><strong>Updating or checking compatibility</strong></summary>
+## Updates
 
-- In **Settings → System → About**, check that **System type** shows a 64-bit operating system and an x64 processor.
-- For the first update, close the player and run the new installer under the same Windows account. Future updates download in the background. Open **Settings → Install update** when you are ready to close the player and start setup. Windows can still display a publisher warning.
-- If Windows asks which app should open the download, check the filename. The two automatic GitHub source archives do not install the player.
+Open **Settings** in Tmsa7 Player. The installer downloads in the background. Select **Install update** when you are ready to close the player and start setup.
+
+If you only see **On GitHub**, download the EXE above and run it under the same Windows account. Keep the previous installation scope so the installer updates your existing copy.
+
+<details>
+<summary><strong>Check your PC or download</strong></summary>
+
+- In Windows, open **Settings → System → About**. Under **System type**, look for a 64-bit operating system and an x64 processor.
+- If Windows asks which app should open the file, check that you downloaded **Tmsa7-Player-windows.exe**. The GitHub source archives contain the guides and artwork.
 
 [Microsoft’s SmartScreen overview](https://learn.microsoft.com/en-us/windows/security/operating-system-security/virus-and-threat-protection/microsoft-defender-smartscreen/)
 
@@ -25,6 +30,6 @@
 
 [![Windows home screen with sample data](../assets/windows.jpg)](../assets/windows.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.
 
 Windows uses [FFmpeg](https://ffmpeg.org/) under the [LGPL v2.1 or later](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). [FFmpeg source and build files](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/FFmpeg-source-electron-45.8.3.zip) are available separately.

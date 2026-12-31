@@ -2,7 +2,7 @@
 
 The app starts with an empty library. After installing the [right edition for your device](README.md#downloads), open Tmsa7 Player. You need a source you are authorized to use. Windows also supports video folders on your computer.
 
-> **Enter access details only in the player.** A playlist link can include a password. You can start without a Tmsa7 account, activation code or payment.
+> **Enter access details only in the player.** A playlist link can include a password. You can start without a Tmsa7 account, activation code or payment. The Android TV Downloader code is only for installation.
 
 ## Choose a sign-in method
 
@@ -21,6 +21,10 @@ The app starts with an empty library. After installing the [right edition for yo
 
 Open **Settings** to switch, edit, remove or add a profile. Removing a local profile does not cancel your provider subscription. Keep your original access details in a safe place before uninstalling or resetting a device.
 
-Checks run automatically. In **Settings**, select **Check for updates** to check now. On a TV remote, move up from the first account to reach the button. A newer release shows download progress or a download action. Select **Install update** when you are ready on Windows, Android or Fire TV. On Samsung or LG select **Download update** and scan the code, then follow the [device guide](README.md#downloads). The first release requires one manual update. A failed check leaves playback available.
+Checks run automatically. To check now, open **Settings → Check for updates**. On a TV remote, move up from the first account to reach the button.
+
+- **Windows, Android and Fire TV** — Choose **Install update** after the download finishes.
+- **Samsung and LG** — Use the [Samsung](guides/samsung.md#update-an-existing-copy) or [LG](guides/lg.md#updates) instructions to install the update. A QR code opens the download on your phone.
+- **Only see On GitHub?** [Install the current edition](README.md#downloads) over your existing copy to enable the newer update options.
 
 For network, playback or setup problems, see [Troubleshooting](TROUBLESHOOTING.md). Read [Privacy and your data](PRIVACY.md) before setting up a shared device.

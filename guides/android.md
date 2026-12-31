@@ -9,7 +9,7 @@
 <details>
 <summary><strong>Android asks for permission to install</strong></summary>
 
-On Android 8 or later, choose **Settings** in the prompt. Allow installation only for the browser or file manager that opened the APK. Return to the download and tap **Install**.
+On Android 8 or later, choose **Settings** in the prompt. Allow installation only for the browser or file manager that opened the APK. Return to the download and tap **Install**. Restore the previous permission afterward.
 
 On Android 6 or 7, the temporary setting is **Security → Unknown sources**. Restore the original permission after the attempt, even if it fails. Keep Play Protect on. Stop if your device reports a harmful file or blocks installation by policy.
 
@@ -26,16 +26,14 @@ Connect the unlocked phone by USB. Choose **File transfer** on the phone and cop
 
 </details>
 
-<details>
-<summary><strong>Updates and installation warnings</strong></summary>
+## Updates
 
-Install this edition once over the first release. Future APKs download automatically on unmetered connections. Open **Settings** in the player to check now or choose **Download update** on a metered connection. Select **Install update** when ready. If your device requests permission to install from this app, review it and return to the player. Select **Install update** again to open the system installer. You can revoke the permission afterward. If the device does not offer that option, use the download link above.
+Open **Settings → Check for updates** in Tmsa7 Player. The APK downloads automatically on an unmetered connection. On a metered connection, choose **Download update** first.
 
-Open the newer APK for the same device and choose **Update**. Stop if your device blocks installation or reports a harmful file. If the signatures differ, keep the current installation until you can restore your profiles. Uninstalling may erase local data.
+1. Select **Install update**. If the device asks for installation permission, allow it for Tmsa7 Player, return to the player and select **Install update** again.
+2. Choose **Update** in the system installer. Restore any temporary permissions afterward.
 
-[Android update requirements](https://developer.android.com/google/play/app-updates)
-
-</details>
+If you only see **On GitHub**, open the latest **Android Mobile APK** from the link above and choose **Update**. Keep your existing copy if the device reports a [signature mismatch](https://developer.android.com/google/play/app-updates) or asks you to uninstall. Removing the app can erase profiles.
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
@@ -43,4 +41,4 @@ Open the newer APK for the same device and choose **Update**. Stop if your devic
 
 [![Android Mobile home screen with sample data](../assets/android.jpg)](../assets/android.mp4)
 
-Open the image for a short, silent tour. The examples use fictional data.
+Select the image for a 15-second silent tour recorded with sample data. The video shows an earlier version.
