@@ -1,5 +1,17 @@
 # Release notes
 
+## v2026.12.31-3 · Sign-in and live playback
+
+**All six editions** now have an eye button in the Xtream password field. The last character briefly appears as you type. Pasted credentials and saved profiles stay masked. On a TV, move sideways from the password field toward the eye and press OK. Native TV keyboards may use their own password display settings.
+
+**Windows** can now play compatible continuous MPEG-TS channels when the HLS stream is unavailable. Switching streams no longer leaves the player showing “Paused” for a failed connection. If the provider refuses both requests, the player can show an HTTP status such as 403. No provider details are needed in a public report.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.9 | 1.7.24 | 1.4.9 | 1.2.5 | 2.10.9 | 1.0.12 |
+
+Open **Settings → Check for updates** or choose your [device and guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads). Windows and Android require confirmation to install. The Windows installer is self-signed. Keep security protections enabled. Samsung requires Developer Mode and signing for your TV. LG requires an active Developer Mode session.
+
 ## v2026.12.31-2 · Automatic update checks
 
 All editions check GitHub in the background. **Settings → Check for updates** checks immediately. Windows, Android and Fire TV verify and download newer installers automatically. On metered Android networks, start the download manually. Select **Install update** when ready. Samsung and LG offer a QR code for the correct package and still require Developer Mode.

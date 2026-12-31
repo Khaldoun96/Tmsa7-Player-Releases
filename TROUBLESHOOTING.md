@@ -20,6 +20,10 @@ Check the source type, protocol, port, path and accidental spaces. Use HTTPS whe
 
 Try a second item from the same source. If only one fails, the stream or its format may be the cause. If several fail, close other streams, reconnect to your network and restart the player. Check your provider’s simultaneous connection limit. If playback consistently fails after seeking, record the approximate position and button sequence for a report.
 
+## Why does Live TV say “Paused” while movies work on Windows?
+
+Update to **2.18.9** or later and reopen the channel. The player can switch from HLS to a compatible MPEG-TS stream. If you see **HTTP 401** or **HTTP 403**, the server declined the request. Ask your provider privately whether live access is enabled for your account and network. For other errors, include the app version and the short message in your report. Never post stream URLs or login details.
+
 ## Why are subtitles missing?
 
 Check the player’s subtitle menu for a built-in track. Availability depends on the title and device. If online search is offered, verify the language, title, season and episode. An external service may be unavailable or have no match. See [Privacy](PRIVACY.md) before using online search.
