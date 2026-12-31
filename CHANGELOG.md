@@ -1,5 +1,21 @@
 # Release notes
 
+## v2026.12.31-5 · Windows 2.18.11 · Live TV redirects
+
+Live TV now follows eligible redirects from HTTPS to HTTP automatically for HLS and MPEG-TS. Keep the original account URL. No extra setting is needed.
+
+HTTP video travels unencrypted and can be seen or changed in transit. Prefer an end-to-end HTTPS feed when available. The player blocks redirects that would send recognized account credentials, access tokens or HLS keys over HTTP. Sign-in and software update protections stay in place.
+
+**Updating from Windows 2.18.8 or later**
+
+Open **Settings → Check for updates**, let the download finish and select **Install update**. Windows 2.18.7 needs one manual update using the [Windows guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/windows.md). The Windows installer is self-signed. Keep system protections enabled.
+
+The other five editions are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.11 | 1.7.24 | 1.4.9 | 1.2.5 | 2.10.9 | 1.0.12 |
+
 ## v2026.12.31-4 · Windows 2.18.10 · Live TV and mini player
 
 - Live TV can retry an interrupted connection using the Windows network client and switch streams if the first one opens without sending video. It also recognizes more HLS and MPEG-TS feeds. Short error codes help identify the cause of a failed connection.
