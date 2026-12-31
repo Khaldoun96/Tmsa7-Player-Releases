@@ -1,5 +1,20 @@
 # Release notes
 
+## v2026.12.31-6 · Live TV and Xtream sign-in · All six editions
+
+- Live TV can use a same-server stream supplied by the provider and try other compatible formats and legacy channel paths when a stream fails to start. This helps when the catalog loads but the player receives HTTP 459 on one path.
+- Xtream now handles protocol and port choices more consistently. Keep the provider's original address. Use HTTPS when available. Entering HTTP sends account details and media over an unencrypted connection.
+- Windows now uses a consistent player identity for sign-in and Live TV. It can retry certain connection failures through its second network client, and try a signed media redirect over HTTPS. Sensitive redirects are still restricted.
+- A provider may reject all available routes. If playback still fails, report just your version and the short error code. Do not share links or account details.
+
+**How to update**
+
+On Windows 2.18.8+ or Android mobile 1.2.4+, open **Settings → Check for updates**. Confirm installation after the download. Older builds with a check-only button need a one-time installer download. The Windows installer is self-signed. For Android TV and Fire TV, use the update control if supported. For Samsung and LG, follow the [installation guides](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads). Samsung requires signing for the target TV.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.12 | 1.7.25 | 1.4.10 | 1.2.6 | 2.10.10 | 1.0.13 |
+
 ## v2026.12.31-5 · Windows 2.18.11 · Live TV redirects
 
 Live TV now follows eligible redirects from HTTPS to HTTP automatically for HLS and MPEG-TS. Keep the original account URL. No extra setting is needed.

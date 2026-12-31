@@ -24,12 +24,14 @@ Try a second item from the same source. If only one fails, the stream or its for
 
 Check the version on the update button. On **2.18.8 or later**, select **Check for updates** and then **Install update** once the download finishes. Version 2.18.7 can only check for updates. Use the [Windows installer](guides/windows.md) once to enable in-app downloads.
 
-On **2.18.11**, reopen the channel and check the short code beside the player status.
+On **2.18.12**, reopen the channel and check the short code beside the player status.
 
 - **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
+- **HTTP 459** has no [standard meaning](https://www.iana.org/assignments/http-status-codes). Live TV tries compatible routes at startup. If all fail, check live access and the supported output format with your provider. Avoid repeated reconnects.
 - **HTTP 429** means the server is limiting requests. Wait before trying again.
 - **DNS, NETWORK, PROXY or TIMEOUT** indicates a connection problem. Check whether other channels or networks behave differently.
 - **TLS or ACCESS_DENIED** indicates a secure connection or access problem. Keep certificate checks and Windows security protections enabled.
+- **HTTPS-CREDENTIALS** means the player prevented forwarding sensitive details. **HTTPS-DESTINATION** indicates a restricted address. **HTTPS-LOOP**, **HTTPS-CHAIN** and **HTTPS-POLICY** indicate a loop, restricted redirect chain or disallowed request type. Keep your original URL and request an end-to-end HTTPS stream if needed.
 - **HTTPS** means a secure request led to an HTTP destination the player could not follow safely. Eligible live media redirects work automatically. Keep your original account URL and ask your provider for an HTTPS feed if the error continues.
 - **FORMAT or DECODE** indicates that the player could not read or decode the media. Check whether your provider offers an alternative format.
 
