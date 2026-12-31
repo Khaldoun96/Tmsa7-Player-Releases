@@ -26,7 +26,7 @@ Check the version on the update button. On **2.18.8 or later**, select **Check f
 
 If the source supports format selection, use **Settings → Edit account → Live format**. Start with **Auto**. For a startup or format error, try **MPEG-TS** or **HLS** if your provider supports it. Save, close other streams on the account and reopen one channel. Signed M3U playlists keep the format built into the link.
 
-On Windows **2.18.15**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step.
+On Windows **2.18.16**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step. If all live channels started failing with **TLS** in Windows 2.18.15, update first. Supported streams now use a separate playback ticket automatically and preserve your original HTTP port.
 
 - **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
 - **HTTP 459 COUNTRY** indicates an explicit location restriction returned by the service. Switching formats cannot change access permissions. Ask the provider whether the stream is available for your connection.

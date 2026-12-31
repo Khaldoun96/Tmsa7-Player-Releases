@@ -1,5 +1,19 @@
 # Release notes
 
+## v2026.12.31-11 · Windows 2.18.16 · Live TV playback
+
+This update fixes a Windows 2.18.15 regression that could leave every channel black and show **TLS** after a provider redirected playback. Windows keeps the selected HTTP port and can use a provider-issued ticket on a separate media server without sending your username or password there. This works automatically for supported HLS and MPEG-TS links.
+
+**To update**, open **Settings → Check for updates**, then choose **Install update**. You can keep your saved accounts. The Windows installer is self-signed.
+
+If you see **HTTP 459 COUNTRY**, the service has declined the stream for your location. Ask your provider where the account can be used.
+
+The other five installers are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.16 | 1.7.27 | 1.4.12 | 1.2.8 | 2.10.12 | 1.0.15 |
+
 ## v2026.12.31-10 · Live TV recovery on Samsung, LG, Android and Fire TV
 
 If an Xtream channel fails to start, the player now tries more paths on the original provider automatically. Android and Fire TV can also retry eligible playback tickets on the original HTTPS server. You can keep your saved account and current stream format.

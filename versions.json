@@ -3,32 +3,32 @@
   "versions": {
     "samsung": "1.7.27",
     "lg": "1.4.12",
-    "windows": "2.18.15",
+    "windows": "2.18.16",
     "android": "1.2.8",
     "android-tv": "2.10.12",
     "fire-tv": "1.0.15"
   },
-  "tag": "v2026.12.31-10",
+  "tag": "v2026.12.31-11",
   "files": {
     "windows": {
-      "size": 124130456,
-      "sha256": "e254aa789f87a0247a246b51e2f188fd9d81cbc02c1035728c73a057697e9081",
-      "signature": "VvK5/MjAK83hmJLVMgAhZGW0LimbSlHYYL+YLUmZ7OdgoNOg8fYbtkwgxEVzZHLFQA7khmUkHL9aqK8LUxHgLtOlEdbJXhBRjmfJzWo2wT/HlnfhwW9Y1Fze4J0F0EKyW/YGUGl0KPWltuIEOgKmNBjg5IpczmxHfL3FSkh/ytDQv4wjpf1hIEdPOpxYrI/fUApPK+gUnf4GA3eP3d8DNsen8RZerDJ0EzltYpYKchoofI3i8h0dzzEkT8HoGyxg1LyQjoq/vrnTIiw6JcYO1HqrxUioovliBF731v4LIWZK/nqhbAxZpU20WT3vKbuVFcPKduSb71r1kTaIed6WDy+VqpGqqLNh3R+x3FGHj52bcgtGJ8p8YRu5v9qM1yWPZwo65RU4oJsq/luGQi+zK4hSOdzRnph4mp3g7qCBC4wx6p41hPkvhuGH9w47SWNidRQU4ClcT1k0TkQexq2UlKcXi0Husnw1TZ+2rvqS+H+vunV+AFR1EDpM159DSbym"
+      "size": 124130656,
+      "sha256": "4b16ddf35c111d2fceebf2bc87f5e7c785bc76e4bcdb1102a94461d7ab9c2c31",
+      "signature": "ohTKG+FL1BuylTb/TdvNXO4e1HCwcnjsPxZ1LgLiTN+UvdmDobkkoYQRCDt7lcXsTkpj+hVw23UZGdp188rwHnCYPkOD2SknkDSF6uGq+MQlARXFhvS8KRuL6GEuw6KEzp2HYktDrvhS0uLPNNzj9ouP9npQMjQMCCg5ELCTTOtjNjs6z5gpNWdZiK6kgVYRmZ5G08T+naZgCH1Nvc7vWgPfE5d0Ky42hXSjQ10qZ+ozpVbhdJ/qOiQtHGW8ZczCf5EMg++IHJ+2Jz698EDUsbkEa1NpcJYeobPnusZEqMtC8TLn33jy3R+Rmbx2EaO3u2j3FzK+Af2OaVSM95Ye7oD1srf0lQGORrXHNTjhuZ9cQG/iZ9QFwIGKGzTWOfucFMnbQ+BcDoozd2vGmGAmg+BumveX1zQg0Ga8ERXDoYCALRxRZBHmASzptmsC5eOp5IkiINGBTyFMnmkPrRBH1+uVMslwDNz//8nR8zEXIEvsoIyZugbT6OO7LgYiZOdR"
     },
     "android": {
       "size": 4317057,
       "sha256": "612aecdb515bf1403302e9b9c0c690f88e8df9ff0264d553ddf5a764864c4012",
-      "signature": "izKAtKI7wrysn7CBqBqsoPcDU0W97ybh1MrdCAh2tt9InCmt/O8Cr01U8FudaPiLg4ErbIKxCPAIleG3HUlIxmFK62f86a3EoB8MptbvjP6sgCT4kKlxDyX73z9j1mb/E48HsuRb0xYTNVG86s0GH7YlzV+m7yVZQHo4olT4ja51eiH1fYY2wiXXEHleNW6mpyV4JjZoFShE9r8G7dxfYMHUPx/48gU+twUXNucxdEOBZMr3wugrvWQ5QWqG1ArevixRtj6U+MCyFapO8uJEb4ri60WhLCCwQi4ePVUQk3DrXiB4qYWVVFzdVQhUbXvCSaKhyFcLkI3tnGAsXrPJxOkZM8Pf3pkVbC/gmXufKHZ/AgDWyNBjc5ZaVyPBsr5BfBYuawUmGfVUT805tvfihdU3aPlwdzhFjwqqzlxWivW5ePz22wUK/1sv4FQPbmu5d4Gwg6ebAUuA9hpAAnNgBGhhkixd8rgvi65kcqRFbKIdaUp0eERvWJwRgpbHJ7vj"
+      "signature": "RakyeEdsudxBch5aiQXnXpxoMr3pLCL8RLc2KlTfzsz6+UpfR4y3hmfxQQi9lssenZo+ZnYzAjGB2vvhugkop7r2mrcQTALkh9fmdvGxSBSSqO1VeBLNC5UC5X0NeKBn/7Lsq0udXIiO5Wwfsc3VIw0X4v0/vJ2uSyhjR3Q5RYaSU7TD+gq0m9JpQn7Nivear8jot2dwmGU2yczFFLXilVmv40SBTscWaHYp0h+GmceG5QXiAgOVtYp8BkTyfgctGBsm7dkOjbwoem1DNoiw3MKXqflmfp+Vj1bd5XCE6QgjLFlZgGA8twMI9IF9SrMKd1ZDscwrPsclcYlaPI2miDpaC8ix4nMNED6yqgmIGgbnFsmHn1aTQ3VZ6jNv5ID124/oSwMR2Em/QrXt3tlAdtLM1CinKve/7gBmW/CNWCZW+2QhAP+fjhGyLQlCIbEH6AGm0xxP+9cSpnXGnAVf4I8TFaA0HpdXIBWnG/SISvWNEwtZCoPKDpJAQjBrYFvR"
     },
     "android-tv": {
       "size": 4383066,
       "sha256": "2c003f900e4b15aeb846cf78b2d562f2641967892d96869bf28fc9b5ed8f2c54",
-      "signature": "gpvRE+NIrE7IDiXOIVNDcockYP7MalG8Y6JhLSaZM7lbWrw4npwWIoHl/HQlqpfbcSVQjqJ22B2bXGO4kHu7uUuCI8vIU4e8UoO646FYfiECOaK8+U0oCVI9BVeZ3MHoBexvGFni3d+pa5Kim6QvgCT+35F7J3fTpDGIPLvQH5jKIakosOJCstOFh0BvPjYXOD86304fliLDEjfyF1LN+5KjRGvlQfKk4Okvb9s/Wx/hj6f82Rx/GbMpS5BdRet23QqLBuKaPOwV83ZBURKIz3pADX7ytZ1TTOmULdlWAIkP8ezf2SFHX8IiiUg3fGAmXLgAblYGqMxP/Ok+QG5vn/1trCgOaw8SkK1PGPyThWjg4ozx10w40HaX1lu//Qccg6I+Fec4FQeKAC6TgTqoM4hSuL34hsamHwX1XP84A0c8nUGcaL0JTHebP2VI2qb324Ed4aBTrfR6p1CAe7+bffAiFbp5rzV2kgC1F4hwUO9zKfuFlmpioQH/jMCza6El"
+      "signature": "YKtY/6KnUvy0llcbFsLpR5tPc7X7iHqyDIcVUwnIDTQQ9bvAmkQ2g+vu90kD0ddVEGh3JuUn48KgXR8XWkGu/DdjyGAJF54J7Mc5anLLrRhjwvSWxHjIiWm4MIVH4NfW3O2MmBjfs5pbQZXaCbP9T3H0SveyoCeYNtgiHeZidm16EFg3qHMlEhYNxVIMzPMCfNRX/WEsd9QnPU6Ojimg43uYi01EgzHQtZ41lLIjCyEBzXO+hC9lhdm/yfRkxgONPqzSKiqG7MNjmHBl9faSQBPfTG93QKDkph5dN2pYtOnOqv/XLkZdQtnfzihNuoesCyeTtc3+Gy/ASqB+B45Rvz6xNNLrsowHmx6Z4OjHThaXh3H5WeMDLVpLa3YaQe8PV9+BEfrJVdgJZg44Ni6piIIYplOzpZcAzdYq6//I9mF3FMGE0vU/Bkq0e6878CC7VPigu2ssgDgTVbF1MohhpZ1uOsWa8R3sv7Ts/Kz6bCwmJ5cH/Pcz492Z/g0YGLEx"
     },
     "fire-tv": {
       "size": 4292025,
       "sha256": "b10d734d037e5f892b86914b8c05293463a4ddc806cf9492788774fa3e36af7c",
-      "signature": "dN8Wp6698u/FAn8cRkM8/UyNi6HOqeiNV8vuQSNOyeBrVNKJP1BW87dJrKeIo+eoPMbNfGHhSfZwiG3kO1vLY2sfyd8zwL8at5l5BPB/xTjROiugGFGST2TAHJfCtMAad0QEh8WMhTfFOVw5yImHnq9ET+84jCM23HShGx8G1XZzC9pZ0Ye1u88mfvEWr/RiUTfX828DHHm9fWz5INVVKR/FzRm1bINDsEpMKQmS7jybDsM+8fD/HS7lxkbEYR4Vn3DkCVJndhmTBV5BsxMfqj0Qu60hRdn6EtasEiJx0ii7UdQ9vUHH8TD4XMKvC1iiWfWMy5vnT7K45dJu507qLkdjxZftRLuNnbSdXfCoVOa3oqCL2cliWtkeYoYvW8NCVANYyxoJjGJz8hlAHcAA0ykU4QiJNQk9fjLsTVFP5oP3Pxf0I5G4agRBuOOjBrjysX4jOJrt4z+RxWeMuaHW27rpyQPh4fszIoegqMQhn9idPsCR98fkdVwcg4SjUDfP"
+      "signature": "Ey4xUH09ydDRbFBwdqpAIMx0QTsCdm48R+rqq3L61wX0G2uwodgI4J6amjZ7bcg6Amr+i1dqowLdZdsJNoRlEbsEgelEOhbB1lz3RuuCfBHADc0TORFlBMGthadTcepOx3BgRPY3BFPEeY/0T+CBLHGnCqvAvrBCga0lrviSFnCllKH1JabgsCRhASCzdph0csfDPPkDNlJNW8xtDSY7P4Qk7Vg3jQLGmi9zROHaq9aG7rsSWHZtxs0nXRdUFj2Wmah195tZZCM1J/Rd86XX7eVom2ZmcP7FAOrdaKI38/iVFVBq7jYEoC3a/pUTx/o5tEofaqHmIYxv8y7ULuqKkacWfOCMH6pnJMP48YS+GUbpv/K40cf2sTonvWIQaqccU5xTXe6l6EFmoH+jO4bmsEbGRAO+ceTXBdl8CUvJ8/vgVKZzkN/lzZyvfjPfqX5ufd0DxuwU/ouMz0Z2+IXWKuBIlNdMPS/iJsqmPdSu10gYXBa97AltUlFzoK9X1n49"
     }
   }
 }
