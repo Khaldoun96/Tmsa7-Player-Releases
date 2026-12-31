@@ -26,15 +26,16 @@ Check the version on the update button. On **2.18.8 or later**, select **Check f
 
 If the source supports format selection, use **Settings → Edit account → Live format**. Start with **Auto**. For a startup or format error, try **MPEG-TS** or **HLS** if your provider supports it. Save, close other streams on the account and reopen one channel. Signed M3U playlists keep the format built into the link.
 
-On Windows **2.18.13**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step.
+On Windows **2.18.14**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step.
 
 - **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
 - **HTTP 459 COUNTRY** indicates an explicit location restriction returned by the service. Switching formats cannot change access permissions. Ask the provider whether the stream is available for your connection.
 - **HTTP 459** has no [standard meaning](https://www.iana.org/assignments/http-status-codes). Live TV tries compatible routes at startup. If all fail, check live access and the supported output format with your provider. Avoid repeated reconnects.
+- **HTTP 404** means a requested resource was unavailable. The playback step distinguishes a channel request from a missing playlist or segment.
 - **HTTP 429** means the server is limiting requests. Wait before trying again.
 - **DNS, NETWORK, PROXY or TIMEOUT** indicates a connection problem. Check whether other channels or networks behave differently.
 - **TLS or ACCESS_DENIED** indicates a secure connection or access problem. Keep certificate checks and Windows security protections enabled.
-- **HTTPS-CREDENTIALS** means the player prevented forwarding sensitive details. **HTTPS-DESTINATION** indicates a restricted address. **HTTPS-LOOP**, **HTTPS-CHAIN** and **HTTPS-POLICY** indicate a loop, restricted redirect chain or disallowed request type. Keep your original URL and request an end-to-end HTTPS stream if needed.
+- **HTTPS-CREDENTIALS** means the player stopped a redirect that might expose account details. **HOST** means the server changed, **PORT** means the service port changed and **ENCODING** means the player could not safely interpret the link. Changing the live format may still reach the same redirect. Keep your HTTPS address and ask your provider for an end-to-end HTTPS stream. **HTTPS-DESTINATION** indicates a restricted address. **HTTPS-LOOP**, **HTTPS-CHAIN** and **HTTPS-POLICY** indicate a loop, restricted redirect chain or disallowed request type. Keep your original URL and request an end-to-end HTTPS stream if needed.
 - **HTTPS** means a secure request led to an HTTP destination the player could not follow safely. Eligible live media redirects work automatically. Keep your original account URL and ask your provider for an HTTPS feed if the error continues.
 - **FORMAT or DECODE** indicates that the player could not read or decode the media. Check whether your provider offers an alternative format.
 

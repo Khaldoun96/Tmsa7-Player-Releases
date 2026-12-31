@@ -1,5 +1,19 @@
 # Release notes
 
+## v2026.12.31-8 · Windows 2.18.14 · Live TV redirects
+
+Some providers switch a live channel from HTTP to HTTPS, then return an HTTP link for the next stream request. Windows now keeps eligible links on the verified HTTPS server. This also covers protected media links inside HTTPS playlists. Starting with HTTP still sends the initial request over HTTP. Use your provider’s HTTPS address when available.
+
+If playback stops, hover over the message beside the channel name. The new **HOST**, **PORT** and **ENCODING** labels help identify a blocked redirect. Share only the version, error code and diagnostic label. Keep account details and stream URLs private.
+
+**Update on Windows** — Open **Settings → Check for updates**, then select **Install update** when the download is ready. The Windows installer is self-signed.
+
+The other five installers are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.14 | 1.7.26 | 1.4.11 | 1.2.7 | 2.10.11 | 1.0.14 |
+
 ## v2026.12.31-7 · Live TV format controls and playlist compatibility
 
 Edit a supported Xtream account in **Settings** to choose **Auto**, **MPEG-TS** or **HLS**. Start with Auto. If the catalog loads but a channel fails to start, try the other format supported by your provider. Save the account and reopen the channel.
