@@ -20,9 +20,19 @@ Check the source type, protocol, port, path and accidental spaces. Use HTTPS whe
 
 Try a second item from the same source. If only one fails, the stream or its format may be the cause. If several fail, close other streams, reconnect to your network and restart the player. Check your provider’s simultaneous connection limit. If playback consistently fails after seeking, record the approximate position and button sequence for a report.
 
-## Why does Live TV say “Paused” while movies work on Windows?
+## Why does Live TV stay black or keep reconnecting on Windows?
 
-Update to **2.18.9** or later and reopen the channel. The player can switch from HLS to a compatible MPEG-TS stream. If you see **HTTP 401** or **HTTP 403**, the server declined the request. Ask your provider privately whether live access is enabled for your account and network. For other errors, include the app version and the short message in your report. Never post stream URLs or login details.
+Check the version on the update button. On **2.18.8 or later**, select **Check for updates** and then **Install update** once the download finishes. Version 2.18.7 can only check for updates. Use the [Windows installer](guides/windows.md) once to enable in-app downloads.
+
+On **2.18.10**, reopen the channel and check the short code beside the player status.
+
+- **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
+- **HTTP 429** means the server is limiting requests. Wait before trying again.
+- **DNS, NETWORK, PROXY or TIMEOUT** indicates a connection problem. Check whether other channels or networks behave differently.
+- **TLS or ACCESS_DENIED** indicates a secure connection or access problem. Keep certificate checks and Windows security protections enabled.
+- **FORMAT or DECODE** indicates that the player could not read or decode the media. Check whether your provider offers an alternative format.
+
+For support, include the app version, the short code and whether other channels work. Keep stream URLs, credentials and provider details private.
 
 ## Why are subtitles missing?
 

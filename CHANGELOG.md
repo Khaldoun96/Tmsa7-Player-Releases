@@ -1,5 +1,20 @@
 # Release notes
 
+## v2026.12.31-4 · Windows 2.18.10 · Live TV and mini player
+
+- Live TV can retry an interrupted connection using the Windows network client and switch streams if the first one opens without sending video. It also recognizes more HLS and MPEG-TS feeds. Short error codes help identify the cause of a failed connection.
+- Back closes a movie or episode. Use the mini player button to keep watching while browsing. Drag the video to any corner of the app window. The player remembers your choice.
+
+**Updating from Windows 2.18.8 or 2.18.9**
+
+Open **Settings → Check for updates**, let the download finish and select **Install update**. Keep the same installation scope. Windows 2.18.7 needs one manual update using the [Windows guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/windows.md). The Windows installer is self-signed. Keep system protections enabled.
+
+The other five editions are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.10 | 1.7.24 | 1.4.9 | 1.2.5 | 2.10.9 | 1.0.12 |
+
 ## v2026.12.31-3 · Sign-in and live playback
 
 **All six editions** now have an eye button in the Xtream password field. The last character briefly appears as you type. Pasted credentials and saved profiles stay masked. On a TV, move sideways from the password field toward the eye and press OK. Native TV keyboards may use their own password display settings.
