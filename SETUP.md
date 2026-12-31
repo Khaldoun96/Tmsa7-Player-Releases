@@ -21,6 +21,6 @@ The app starts with an empty library. After installing the [right edition for yo
 
 Open **Settings** to switch, edit, remove or add a profile. Removing a local profile does not cancel your provider subscription. Keep your original access details in a safe place before uninstalling or resetting a device.
 
-In **Settings**, select **Check for updates**. On a TV remote, move up from the first account to reach the button. Checking leaves the installed app unchanged. Follow the [device guide](README.md#downloads) to update manually. If the check is unavailable you can still use the player.
+Checks run automatically. In **Settings**, select **Check for updates** to check now. On a TV remote, move up from the first account to reach the button. A newer release shows download progress or a download action. Select **Install update** when you are ready on Windows, Android or Fire TV. On Samsung or LG select **Download update** and scan the code, then follow the [device guide](README.md#downloads). The first release requires one manual update. A failed check leaves playback available.
 
 For network, playback or setup problems, see [Troubleshooting](TROUBLESHOOTING.md). Read [Privacy and your data](PRIVACY.md) before setting up a shared device.

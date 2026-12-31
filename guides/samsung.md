@@ -8,6 +8,10 @@
 4. Choose **Install → Install a file** and select the WGT. Follow the Samsung signing prompts, then wait for installation to finish.
 5. On your TV, open **Apps → Tmsa7 Player** and [add your first source](../SETUP.md).
 
+### Updates
+
+Install this build once using the steps above. Future versions are detected automatically. When a new file is available, select **Settings → Download update** and scan the QR code with a phone. It opens the public GitHub download for this TV. You can also use the link above on a computer. Use the same Developer Mode installation steps to finish.
+
 <details>
 <summary><strong>First time? Turn on Developer Mode</strong></summary>
 

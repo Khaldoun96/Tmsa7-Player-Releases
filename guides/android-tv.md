@@ -32,7 +32,9 @@ Download the same Android TV APK on the computer. Copy it to a USB drive, eject 
 <details>
 <summary><strong>Updates and installation warnings</strong></summary>
 
-Choose **Settings → Check for updates** in the player. Open the newer APK for the same device and choose **Update**. Stop if your device blocks installation or reports a harmful file. If the signatures differ, keep the current installation until you can restore your profiles. Uninstalling may erase local data.
+Install this edition once over the first release. Future APKs download automatically on unmetered connections. Open **Settings** in the player to check now or choose **Download update** on a metered connection. Select **Install update** when ready. If your device requests permission to install from this app, review it and return to the player. Select **Install update** again to open the system installer. You can revoke the permission afterward. If the device does not offer that option, use the download link above.
+
+Open the newer APK for the same device and choose **Update**. Stop if your device blocks installation or reports a harmful file. If the signatures differ, keep the current installation until you can restore your profiles. Uninstalling may erase local data.
 
 [Android update requirements](https://developer.android.com/google/play/app-updates)
 

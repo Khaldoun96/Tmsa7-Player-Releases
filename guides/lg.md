@@ -10,6 +10,10 @@
 
 > **Keep the app installed.** In Developer Mode, check **Remain Session** and select **EXTEND** while online, before the session expires. LG can remove installed apps when Developer Mode ends.
 
+### Updates
+
+Install this build once using the steps above. Future versions are detected automatically. When a new file is available, select **Settings → Download update** and scan the QR code with a phone. It opens the public GitHub download for this TV. You can also use the link above on a computer. Use the same Developer Mode installation steps to finish.
+
 <details>
 <summary><strong>Install from an Android phone instead of a computer</strong></summary>
 
