@@ -1,5 +1,24 @@
 # Release notes
 
+## v2026.12.31-7 · Live TV format controls and playlist compatibility
+
+Edit a supported Xtream account in **Settings** to choose **Auto**, **MPEG-TS** or **HLS**. Start with Auto. If the catalog loads but a channel fails to start, try the other format supported by your provider. Save the account and reopen the channel.
+
+- Auto remembers a working format for that account. The provider's supported formats take precedence.
+- Signed playlists keep their original URL. Compatible playlist imports can reopen the supplied list when the account API is missing.
+- Live playback handles startup errors more consistently. Where the player can read an explicit country restriction, it stops trying other formats and reports the restriction.
+- Fire TV now treats an HLS playlist as one stream and resolves relative channel links.
+
+A player update cannot grant access to restricted media. If a channel still fails, report the version and short error code only. Never share your playlist URL or password.
+
+### Updating
+
+On Windows 2.18.8+ and supported Android builds, open **Settings → Check for updates**. Choose **Install update** when the verified download is ready. The Windows installer is self-signed. For Samsung and LG use the download QR code and follow the [installation guides](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads). Samsung requires signing for the target TV.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.13 | 1.7.26 | 1.4.11 | 1.2.7 | 2.10.11 | 1.0.14 |
+
 ## v2026.12.31-6 · Live TV and Xtream sign-in · All six editions
 
 - Live TV can use a same-server stream supplied by the provider and try other compatible formats and legacy channel paths when a stream fails to start. This helps when the catalog loads but the player receives HTTP 459 on one path.

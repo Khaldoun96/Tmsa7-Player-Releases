@@ -24,9 +24,12 @@ Try a second item from the same source. If only one fails, the stream or its for
 
 Check the version on the update button. On **2.18.8 or later**, select **Check for updates** and then **Install update** once the download finishes. Version 2.18.7 can only check for updates. Use the [Windows installer](guides/windows.md) once to enable in-app downloads.
 
-On **2.18.12**, reopen the channel and check the short code beside the player status.
+If the source supports format selection, use **Settings → Edit account → Live format**. Start with **Auto**. For a startup or format error, try **MPEG-TS** or **HLS** if your provider supports it. Save, close other streams on the account and reopen one channel. Signed M3U playlists keep the format built into the link.
+
+On Windows **2.18.13**, hover over the error beside the channel name for more detail about the failed playback step. Only share the version, short code and step.
 
 - **HTTP 401 or 403** means the server or an intermediary declined the request. Confirm live access with your provider privately.
+- **HTTP 459 COUNTRY** indicates an explicit location restriction returned by the service. Switching formats cannot change access permissions. Ask the provider whether the stream is available for your connection.
 - **HTTP 459** has no [standard meaning](https://www.iana.org/assignments/http-status-codes). Live TV tries compatible routes at startup. If all fail, check live access and the supported output format with your provider. Avoid repeated reconnects.
 - **HTTP 429** means the server is limiting requests. Wait before trying again.
 - **DNS, NETWORK, PROXY or TIMEOUT** indicates a connection problem. Check whether other channels or networks behave differently.
