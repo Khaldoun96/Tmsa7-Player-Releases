@@ -1,5 +1,17 @@
 # Release notes
 
+## v2026.12.31-14 · Refreshed home cards
+
+The four home cards now share a deep blue and teal palette. Live TV has a new broadcast symbol. Move between Live TV, Movies, Series and Settings to see the subtle lift on focus. The cards keep their Arabic and English layouts and respect reduced motion.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.18 | 1.7.30 | 1.4.15 | 1.2.11 | 2.10.15 | 1.0.18 |
+
+**Windows, Android and Fire TV** — Check for updates in Settings and confirm installation when prompted.
+
+**Samsung and LG** — Follow the [Samsung guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md) or the [LG guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md). On Samsung, keep your current signing certificate and install over the existing version. Cancel if prompted to uninstall.
+
 ## v2026.12.31-13 · Automatic live playback on all six platforms
 
 Choose a channel and press Play. Tmsa7 Player picks a compatible stream format, respects your provider’s available formats and remembers what played for each account. The manual format selector is gone from both new and saved accounts. An old TS or HLS setting no longer overrides automatic selection. Keep your existing accounts and playlist links.
