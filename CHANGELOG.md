@@ -1,5 +1,19 @@
 # Release notes
 
+## v2026.12.31-10 · Live TV recovery on Samsung, LG, Android and Fire TV
+
+If an Xtream channel fails to start, the player now tries more paths on the original provider automatically. Android and Fire TV can also retry eligible playback tickets on the original HTTPS server. You can keep your saved account and current stream format.
+
+The new retries do not send your saved password to another host. Some providers may still require a different stream address. If a channel still fails, report only the app version, playback step and short error code.
+
+**How to update** — Open **Settings → Check for updates**. On Android and Fire TV, follow the installer prompts. For [Samsung](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md) and [LG](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md), use the QR code or the installation guide. Samsung requires signing for your TV.
+
+Windows 2.18.15 already includes Live TV recovery. Its installer is unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.15 | 1.7.27 | 1.4.12 | 1.2.8 | 2.10.12 | 1.0.15 |
+
 ## v2026.12.31-9 · Windows 2.18.15 · Live TV recovery
 
 Windows now tries additional channel paths on your original provider when a live stream stops at **HOST**. The player also recognizes more provider-issued playback tickets. Recovery is automatic for supported channels and uses your saved sign-in. There is no new prompt.
