@@ -1,5 +1,20 @@
 # Release notes
 
+## v2026.12.31-19 · Open TV-Store from Samsung Settings
+
+**Samsung TV only · 1.7.34**
+
+- In Tmsa7 Player, press the update button in **Settings** to open the Tmsa7 Player page in TV-Store. If the TV only supports opening the store, search for **Tmsa7 Player** there.
+- If TV-Store is unavailable, the player falls back to the GitHub check and QR download. Background checks never open the store.
+
+**Coming from 1.7.33?** Open TV-Store itself. If automatic updates are enabled for Tmsa7 Player, leave the store open and idle. The catalog can take time to catch up with GitHub. Keep the existing app and signing certificate. [Samsung update instructions](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md#update-an-existing-copy)
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.21 | 1.7.34 | 1.4.18 | 1.2.13 | 2.10.18 | 1.0.21 |
+
+All five other installers are unchanged.
+
 ## v2026.12.31-18 · Home and Settings on Windows and Android phones
 
 Windows brings the welcome message closer to the header and keeps Back, Settings and updates together above the account list. On Android phones, the four home cards sit higher with more room along the lower edge. The TV packages are unchanged.

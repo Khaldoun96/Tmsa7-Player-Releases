@@ -24,7 +24,8 @@ Open **Settings** to switch, edit, remove or add a profile. Removing a local pro
 Checks run automatically. To check now, open **Settings → Check for updates**. On a TV remote, move up from the first account to reach the button.
 
 - **Windows, Android and Fire TV** — Choose **Install update** after the download finishes.
-- **Samsung and LG** — Use the [Samsung](guides/samsung.md#update-an-existing-copy) or [LG](guides/lg.md#updates) instructions to install the update. A QR code opens the download on your phone.
+- **Samsung** — The button opens [TV-Store](guides/samsung.md#update-an-existing-copy) when available. Otherwise, use the QR download for an available update.
+- **LG** — Scan the QR code and [install the IPK](guides/lg.md#updates).
 - **Only see On GitHub?** [Install the current edition](README.md#downloads) over your existing copy to enable the newer update options.
 
 For network, playback or setup problems, see [Troubleshooting](TROUBLESHOOTING.md). Read [Privacy and your data](PRIVACY.md) before setting up a shared device.

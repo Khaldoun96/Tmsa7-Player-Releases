@@ -4,8 +4,8 @@
 
 ## How do I check for an update?
 
-1. Open **Settings → Check for updates**. The player looks for a version list on GitHub. The check may be unavailable if GitHub is unreachable or the manifest is unavailable.
-2. If your copy only shows **On GitHub**, use [Downloads](README.md#downloads) once. Newer builds show download progress, **Install update** or a QR code on Samsung and LG. On metered Android networks choose **Download update** if you want to use data.
+1. Open **Settings → Check for updates**. On Samsung 1.7.34 or later this opens TV-Store if available. If the store still shows your current version, allow time for its catalog to refresh. Other editions check GitHub directly.
+2. If you only see **On GitHub**, use [Downloads](README.md#downloads) once. LG and Samsung without TV-Store show a QR code for available updates. On metered Android networks choose **Download update** if you want to use data.
 3. Follow the update steps for [Samsung](guides/samsung.md), [LG](guides/lg.md), [Android TV](guides/android-tv.md), [Android mobile](guides/android.md), [Fire TV](guides/fire-tv.md) or [Windows](guides/windows.md). Install over the existing copy when possible.
 
 If a download fails, check your free space and connection. Select **Retry update** to start again. A failed check does not deactivate the player. If your device cannot open the installer, use [Downloads](README.md#downloads) and your platform guide. Stop if your device warns that the file is unsafe or the signing identity has changed.

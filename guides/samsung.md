@@ -45,7 +45,9 @@ Use the same signing identity as before. If you installed the public WGT manuall
 
 - **With TV-Store** — Open the store on your TV, find **Tmsa7 Player** and select **Update**. You can also turn on [automatic updates](#automatic-updates).
 - **With Apps2Samsung** — Select your TV, open **On the TV** and choose **Update** next to Tmsa7 Player if offered.
-- **Inside Tmsa7 Player** — The app checks GitHub about every 12 hours while active. In **Settings**, check now or choose **Download update** when available. Scan the QR code with your phone to download the WGT. [Install the file](#manual-wgt-installation) to finish.
+- **Inside Tmsa7 Player 1.7.34 or later** — Press the update button in **Settings** to open the Tmsa7 Player page in TV-Store. If the store opens on its home page, search for **Tmsa7 Player**. If the store is unavailable, the button checks GitHub or shows the QR code for an available update. Scan it on your phone and [install the WGT](#manual-wgt-installation).
+
+On older versions, open TV-Store yourself. For automatic updates, leave TV-Store open and idle with [app updates enabled](#automatic-updates). Tmsa7 Player also checks GitHub about every 12 hours while active. That check never opens the store on its own.
 
 The catalog can take time to refresh. Compare the **Tizen version** in [Downloads](../README.md#downloads) with the installed version. Some releases only update other devices.
 
