@@ -47,7 +47,7 @@ Check the player’s subtitle menu for a built-in track. Availability depends on
 
 ## What if installation fails or the app disappears?
 
-- [Samsung](guides/samsung.md) — The WGT starts unsigned. Check Developer Mode and enter the installer device’s address in **Host PC IP**. For updates, reuse the original author certificate.
+- [Samsung](guides/samsung.md) — For direct installation, set **Host PC IP** to the installer device’s address. For [TV-Store](guides/samsung.md#optional-tv-store-setup), arm it first, then switch to `127.0.0.1` and restart the TV. If an update asks to remove the app, cancel and [check your certificate and settings](guides/samsung.md#keep-your-accounts-when-updating).
 - [LG](guides/lg.md) — Check the Developer Mode timer. Press **EXTEND** while time remains. If the session has expired and the app disappeared, re-enable Developer Mode and reinstall.
 - **Android or Fire TV** — Check the APK edition. Fire TV models running Vega OS cannot use APKs. If a debug build is already installed, its signature may conflict with the release build.
 - [Windows](guides/windows.md) — Choose the x64 EXE on a compatible PC. This build uses a self-signed test certificate. If Windows blocks it or warns about the publisher, stop. Keep Windows security protections enabled.
