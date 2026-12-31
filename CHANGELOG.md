@@ -1,5 +1,21 @@
 # Release notes
 
+## v2026.12.31-12 · Live TV on Android, Fire TV, Samsung and LG
+
+Live TV now keeps the protocol and port you entered when it tries another channel path. This prevents a second connection attempt from failing with TLS on an HTTP-only port.
+
+Android and Fire TV can now use a matching provider-issued channel ticket when the player receives a redirect it cannot follow. Samsung and LG can use matching HTTPS tickets supplied in the channel list. TV firmware handles redirects internally and may hide the destination from the app. No extra sign-in is required for supported tickets.
+
+**Android and Fire TV** — Open Settings, check for updates and confirm installation when prompted.
+
+**Samsung and LG** — Use the updated TV package and follow your installation guide. Samsung requires signing for your TV.
+
+Windows 2.18.16 includes the Live TV fix from the previous release. Its installer is unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.16 | 1.7.28 | 1.4.13 | 1.2.9 | 2.10.13 | 1.0.16 |
+
 ## v2026.12.31-11 · Windows 2.18.16 · Live TV playback
 
 This update fixes a Windows 2.18.15 regression that could leave every channel black and show **TLS** after a provider redirected playback. Windows keeps the selected HTTP port and can use a provider-issued ticket on a separate media server without sending your username or password there. This works automatically for supported HLS and MPEG-TS links.
