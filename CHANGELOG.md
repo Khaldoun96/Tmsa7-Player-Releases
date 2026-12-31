@@ -1,5 +1,17 @@
 # Release notes
 
+## v2026.12.31-18 · Home and Settings on Windows and Android phones
+
+Windows brings the welcome message closer to the header and keeps Back, Settings and updates together above the account list. On Android phones, the four home cards sit higher with more room along the lower edge. The TV packages are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.21 | 1.7.33 | 1.4.18 | 1.2.13 | 2.10.18 | 1.0.21 |
+
+**Windows, Android and Fire TV** — Check for updates in Settings and confirm installation when prompted.
+
+**Samsung and LG** — Follow the [Samsung guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md) or the [LG guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md). If you already use TV-Store, open it and use its upload page on your phone or computer to send the Samsung WGT. Close Apps2Samsung before confirming on the TV. Keep your existing signing certificate and cancel any prompt to uninstall.
+
 ## v2026.12.31-17 · Smoother TV home navigation
 
 The TV home screen keeps the same colors, icons and layout. The artwork is prepared in advance, and each remote step updates only the two affected cards. Holding an arrow at the edge skips repeated work. Windows and Android mobile are unchanged.
