@@ -1,5 +1,17 @@
 # Release notes
 
+## v2026.12.31-13 · Automatic live playback on all six platforms
+
+Choose a channel and press Play. Tmsa7 Player picks a compatible stream format, respects your provider’s available formats and remembers what played for each account. The manual format selector is gone from both new and saved accounts. An old TS or HLS setting no longer overrides automatic selection. Keep your existing accounts and playlist links.
+
+**Windows, Android and Fire TV** — Check for updates in Settings and confirm installation when prompted.
+
+**Samsung and LG** — Use the [Samsung guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/samsung.md) or [LG guide](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/guides/lg.md). The Samsung guide includes a way to add this repository to Apps2Samsung once.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.17 | 1.7.29 | 1.4.14 | 1.2.10 | 2.10.14 | 1.0.17 |
+
 ## v2026.12.31-12 · Live TV on Android, Fire TV, Samsung and LG
 
 Live TV now keeps the protocol and port you entered when it tries another channel path. This prevents a second connection attempt from failing with TLS on an HTTP-only port.

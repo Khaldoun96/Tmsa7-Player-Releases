@@ -1,16 +1,28 @@
 # Samsung Smart TV
 
-**Tizen 5.0 or later.** Use an Android phone or a computer on the same home network as your TV. Apps2Samsung signs the player for your TV and installs it. You only need the phone or computer for setup and updates.
+**Tizen 5.0 or later.** Use [Apps2Samsung](https://apps2samsung.com/) on an Android phone or computer on the same home network as your TV. This is a developer-mode installation. You can turn off the phone or computer once the player is installed.
 
-1. **[Download the Samsung WGT](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt)** on your phone or computer. Keep the file intact.
-2. Get [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases) on that device and open it. Select your TV.
-3. If prompted, follow **Fix Developer Mode**. See the steps below if this is your first install.
-4. Choose **Install → Install a file** and select the WGT. Follow the Samsung signing prompts, then wait for installation to finish.
-5. On your TV, open **Apps → Tmsa7 Player** and [add your first source](../SETUP.md).
+## Install from GitHub
 
-### Updates
+1. Open Apps2Samsung and select your TV. If prompted, follow **Fix Developer Mode** or use the first-time steps below.
+2. Open **Settings → Installing → Your sources**. Add this repository once.
 
-Install this build once using the steps above. Future versions are detected automatically. When a new file is available, select **Settings → Download update** and scan the QR code with a phone. It opens the public GitHub download for this TV. You can also use the link above on a computer. Use the same Developer Mode installation steps to finish.
+   ```text
+   https://github.com/Khaldoun96/Tmsa7-Player-Releases
+   ```
+
+3. Find **Tmsa7 Player** in the catalog under your added source. Choose the Samsung WGT if asked. Select **Install**. The first install prompts you to sign in to Samsung to create a certificate for your TV.
+4. On your TV, open **Apps → Tmsa7 Player** and [add your first source](../SETUP.md).
+
+**Missing the source option?** [Download the Samsung WGT](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt), keep it intact and use **Install → Install a file** in Apps2Samsung.
+
+## Update without losing your accounts
+
+Open Apps2Samsung on the same phone or computer, select the TV and refresh your sources. Install the newer version over the existing copy with the same author certificate. Keep **Uninstall installed version first** off.
+
+Tmsa7 Player checks GitHub automatically. Its **Settings → Download update** QR code is an alternative way to get the WGT. The phone or computer still handles signing and installation. Adding a GitHub link in Apps2Samsung does not add the app to TV-Store on your TV.
+
+[How Apps2Samsung sources work](https://github.com/Apps2Samsung/tizen-community-packages) · [Apps2Samsung installation help](https://github.com/Apps2Samsung/Apps2Samsung/wiki)
 
 <details>
 <summary><strong>First time? Turn on Developer Mode</strong></summary>
