@@ -1,0 +1,42 @@
+# Troubleshooting
+
+## How do I check for an update?
+
+1. Open **Settings → Check for updates**. The player looks for a version list on GitHub. The check may be unavailable if GitHub is unreachable or the manifest is unavailable.
+2. If a newer version is available, open [Downloads](README.md#downloads) and select the package for your platform. Checking alone leaves the installed app unchanged.
+3. Follow the update steps for [Samsung](guides/samsung.md), [LG](guides/lg.md), [Android TV](guides/android-tv.md), [Android mobile](guides/android.md), [Fire TV](guides/fire-tv.md) or [Windows](guides/windows.md). Install over the existing copy when possible.
+
+If you cannot reach Settings, the check fails or an older build lacks this button, check Downloads directly. A failed update check does not deactivate the player.
+
+## Why is my library empty?
+
+The player includes no channels or subscriptions. Add your authorized source from the sign-in screen or choose **Settings → Add another account**. Use **Xtream** for a server address plus username and password, **M3U** for a playlist URL, or **Stalker / MAG** for portal details supplied by your provider.
+
+## Why does sign-in fail?
+
+Check the source type, protocol, port, path and accidental spaces. Use HTTPS when available. Verify the device date, time and internet connection. If access has expired or the provider requires a particular portal identifier, contact the provider privately. No Tmsa7 activation code or payment is needed.
+
+## Why does playback stall or show a black screen?
+
+Try a second item from the same source. If only one fails, the stream or its format may be the cause. If several fail, close other streams, reconnect to your network and restart the player. Check your provider’s simultaneous connection limit. If playback consistently fails after seeking, record the approximate position and button sequence for a report.
+
+## Why are subtitles missing?
+
+Check the player’s subtitle menu for a built-in track. Availability depends on the title and device. If online search is offered, verify the language, title, season and episode. An external service may be unavailable or have no match. See [Privacy](PRIVACY.md) before using online search.
+
+## What if installation fails or the app disappears?
+
+- [Samsung](guides/samsung.md) — The WGT starts unsigned. Check Developer Mode and enter the installer device’s address in **Host PC IP**. For updates, reuse the original author certificate.
+- [LG](guides/lg.md) — Check the Developer Mode timer. Press **EXTEND** while time remains. If the session has expired and the app disappeared, re-enable Developer Mode and reinstall.
+- **Android or Fire TV** — Check the APK edition. Fire TV models running Vega OS cannot use APKs. If a debug build is already installed, its signature may conflict with the release build.
+- [Windows](guides/windows.md) — Choose the x64 EXE on a compatible PC. This build uses a self-signed test certificate. If Windows blocks it or warns about the publisher, stop. Keep Windows security protections enabled.
+
+## What if a checksum is wrong?
+
+Do not open or install the file. Check the filename and version against the checksum list from the same release. Download the original file again. If it still differs, keep the file closed and follow the [private reporting steps](SECURITY.md).
+
+## How do I protect my profiles?
+
+Keep your original provider details somewhere private. Profiles are stored locally. Stop if an update asks you to uninstall, erase data or replace a conflicting signature. If data has already been cleared, add the source again using your provider’s details.
+
+Still stuck? Follow the [support steps](SUPPORT.md) without sharing credentials, playlist URLs or device identifiers.

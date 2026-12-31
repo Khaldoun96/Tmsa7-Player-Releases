@@ -1,0 +1,54 @@
+name: Suggest a feature
+description: Describe one change that would make the player or guides easier to use.
+title: "[Suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Your suggestion will be public.** Use fictional examples and plain text.
+        For a possible vulnerability, stop here and follow [private reporting instructions](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/SECURITY.md).
+        Omit provider names, URLs, credentials, playlists, tokens, pairing codes, signing material and device identifiers.
+        Search existing issues first. Do not attach files, screenshots or logs.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platforms would benefit?
+      multiple: true
+      options:
+        - Samsung Tizen
+        - LG webOS
+        - Android TV or Google TV
+        - Android phone or tablet
+        - Amazon Fire TV
+        - Windows
+        - GitHub release or installation guide
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Player and operating system versions
+      description: Include the versions you tried if you know them. Leave out device names and serial numbers.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and where it gets difficult. Mention your remote, touchscreen, mouse or keyboard if relevant.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What should change?
+      description: Describe one improvement and how you would know it worked.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before posting
+      options:
+        - label: I have removed private data, links, identifiers and attachments. This is safe to share publicly and contains no vulnerability details.
+          required: true

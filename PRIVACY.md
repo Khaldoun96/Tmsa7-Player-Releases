@@ -1,0 +1,36 @@
+# Privacy and your data
+
+Tmsa7 Player is free. You can use it without a central Tmsa7 account, device registration or license check. The player starts empty. You choose which authorized sources to add.
+
+## What stays on your device
+
+The player saves profiles, preferences, favorites and viewing progress in local app storage. Profiles can contain provider credentials or playlist links with embedded access tokens. The Windows player can also index local media you select.
+
+Anyone with access to your device may be able to use saved profiles. Remove them in **Settings** before handing the device to someone else. Removing a local profile leaves your separate provider account in place. There is no Tmsa7 cloud backup to restore a lost profile.
+
+## When the player connects to other services
+
+- **Your provider** receives requests for sign-in, listings, guides and playback. A Stalker portal may receive the MAC address you enter. Providers and the servers they link to for media or artwork can see your IP address and the requested resources.
+- **Connection security** depends on the source. Prefer [HTTPS](https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/TLS) when your provider offers it. Plain HTTP can expose credentials, links and viewing requests in transit.
+- **Online subtitles** on Samsung, LG, Windows and Android TV can send a title or media ID, language, season and episode to external services. Searches can contact several services at once. Cinemeta can resolve the title. The Subtitle DB supplies results. LG, Windows and Android TV can also use OpenSubtitles through Stremio, subtitles.website and an Arabic subtitle add-on hosted at `arabic-subtitle-stremio.lovable.app`. Depending on the platform and file, a request can include the filename, file size or video hash. A filename can contain personal details. Restoring a saved subtitle selection can reconnect to those services.
+- **Manual updates** use **Settings → Check for updates**. The player reads a shared `versions.json` file from `raw.githubusercontent.com` and compares versions locally. The request does not include your provider details, device ID or installed app version. GitHub receives ordinary network information such as your IP address and request headers.
+
+## GitHub downloads and updates
+
+GitHub hosts the installer files, documentation, example images and videos, checksums and update information. When you visit the repository, download an installer or check for updates, GitHub can receive your IP address, request time and device or browser information. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+The player does not require a GitHub account. If you follow a link to a third-party installer or guide, that service handles your visit under its own terms.
+
+## Project support
+
+Tmsa7 maintains this project on GitHub. If you open an issue, GitHub publishes your account name, message and attachments. We use these reports to answer questions, reproduce problems and improve the player. Reports can remain visible after an issue closes. Other people can copy public content.
+
+For general questions, see [Support](SUPPORT.md). Keep personal details, credentials, playlists, screenshots and logs out of public reports. For a security problem, use [private reporting](SECURITY.md).
+
+## Privacy choices
+
+Remove saved profiles on the device in Settings. You can edit your own issue text on GitHub. If you shared a secret, follow the [security steps](SECURITY.md) immediately. For requests about data held by GitHub, see [GitHub Privacy Support](https://support.github.com/contact/privacy). For data collected by a streaming provider or subtitle service, contact that service directly.
+
+Depending on applicable law you may have rights to access, correct, erase, restrict or obtain a copy of your information, object to processing or complain to a data protection authority.
+
+[Project information](PROJECT.md) · [Back to downloads](README.md#downloads)
