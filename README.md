@@ -11,7 +11,7 @@ Bring your own media. No Tmsa7 account or activation fee.</p>
 ## Downloads
 
 **[Android TV & Google TV](guides/android-tv.md#install-with-your-remote)** · Enter **3431916** in Downloader by AFTVnews and select **Go**.<br>
-**[Samsung TV](guides/samsung.md)** · Search for **Tmsa7 Player** in Apps2Samsung or TV-Store.
+**[Samsung TV](guides/samsung.md)** · Find **Tmsa7 Player** in Apps2Samsung or TV-Store. [Update with the remote](guides/samsung.md#update-an-existing-copy) · [Automatic updates](guides/samsung.md#automatic-updates)
 
 Samsung and LG require Developer Mode. Start with the guide for your TV.
 
@@ -57,10 +57,10 @@ Tmsa7 Player starts with an empty library. You supply your own authorized media.
 
 ## Updates and support
 
-All editions check GitHub automatically. Open **Settings → Check for updates** to check now.
+All editions check GitHub automatically. For a manual update, open **Settings → Check for updates**.
 
 - **Windows, Android and Fire TV** download the installer and wait for you to select **Install update**. On a metered Android or Fire TV connection, select **Download update** first.
-- **Samsung** opens [TV-Store](guides/samsung.md#update-an-existing-copy) if installed. Otherwise, scan the QR code when an update is available.
+- **Samsung** — The [update button](guides/samsung.md#update-an-existing-copy) opens Tmsa7 Player in TV-Store. Select **Update** there. Without TV-Store, scan the QR code when an update is available.
 - **LG** shows a QR code for the IPK. Finish the update with [Developer Mode](guides/lg.md#updates).
 
 If you only see **On GitHub**, install the [latest version for your device](#downloads) over your existing copy. Uninstalling can erase your profiles.

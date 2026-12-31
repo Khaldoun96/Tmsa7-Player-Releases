@@ -2,13 +2,28 @@
 
 **Tizen 5.0 or later** · Free · Bring your own playlist or account
 
-**TV-Store already set up?** Open it on the TV, search for **Tmsa7 Player** and select **Install** or **Update**. If it shows **Installed**, compare the version with [Downloads](../README.md#downloads).
+**Installing for the first time?** [Start with Apps2Samsung](#first-installation) on your phone or computer. If TV-Store is already set up, search for **Tmsa7 Player** on the TV and select **Install**.
 
-**First time?** Start with [Apps2Samsung](https://apps2samsung.com/) on an Android phone or computer connected to the same home network as your TV. Tmsa7 Player is listed in the [Apps2Samsung community catalog](https://github.com/Apps2Samsung/tizen-community-packages). You can install it there without downloading a file yourself.
+[Update with the remote](#update-an-existing-copy) · [Automatic updates](#automatic-updates) · [Apps2Samsung settings](#keep-your-accounts-when-updating) · [Manual WGT installation](#manual-wgt-installation)
 
-[Update an existing copy](#update-an-existing-copy) · [Optional TV-Store setup](#optional-tv-store-setup) · [Manual WGT installation](#manual-wgt-installation)
+## Update an existing copy
+
+In **Tmsa7 Player 1.7.34 and later**, use the remote to open the player’s [TV-Store](#optional-tv-store-setup) page directly from Settings.
+
+1. Open **Tmsa7 Player → Settings**. From the first account, press **Up** to reach the update button.
+2. Select **Check for updates** or **Download update** and press **OK**. If TV-Store opens on its home screen, search for **Tmsa7 Player**.
+3. In TV-Store, choose **Update**. The button in the player only opens the store.
+
+**Seeing Installed instead of Update?** Compare your version with the **Samsung TV** row in [Downloads](../README.md#downloads). The community catalog can lag behind GitHub. If GitHub has a newer Samsung version, check the store again later. Keep your existing copy installed.
+
+- **On 1.7.33 or earlier**, open TV-Store directly and search for **Tmsa7 Player** to get the first update.
+- **Without TV-Store**, the button checks GitHub and shows a QR code when a newer version is available. Scan it to [install the WGT](#manual-wgt-installation), or skip the file and use **Apps2Samsung → On the TV → Tmsa7 Player → Update**.
+
+Tmsa7 Player checks GitHub about every 12 hours while active. This check never opens the store by itself. To let the TV install updates for you, [enable automatic updates in TV-Store](#automatic-updates).
 
 ## First installation
+
+Use [Apps2Samsung](https://apps2samsung.com/) on an Android phone or computer on the same home network as your TV. Tmsa7 Player is in the [community catalog](https://github.com/Apps2Samsung/tizen-community-packages), so you can skip the manual download.
 
 1. **Open Apps2Samsung.** Note the local IP address it shows for your phone or computer.
 2. **Enable Developer Mode.** On the TV, open **Home → Apps** and enter **12345** using the remote or on-screen number pad. If needed, open **App Settings** first. Turn Developer Mode on, enter the **phone or computer’s IP** in **Host PC IP**, then confirm. Restart the TV by holding the remote’s power button until the Samsung logo appears.
@@ -28,28 +43,18 @@
 
 ## Keep your accounts when updating
 
-In **Apps2Samsung → Settings → Installing**, use these settings. They apply to other apps installed through this copy of Apps2Samsung too.
+On your phone or computer, open **Apps2Samsung → Settings → Installing**. These options apply to all apps installed through this copy of Apps2Samsung. For automatic updates on the TV, use [TV-Store settings](#automatic-updates).
 
 | Setting | Choose | Why |
 | --- | :---: | --- |
 | Always create a new certificate | **Off** | Reuse the saved signing identity. |
 | Uninstall installed version first | **Off** | Keep the existing app and its local data in place. |
-| Install over installed version | **On** | Allow an in-place update. |
+| Install over installed version | **On** | Try to update in place first. |
+
+Already installed the public WGT? Check **On the TV** for **Update** first. The catalog can recognize your existing copy by its app ID.
 
 > [!IMPORTANT]
-> If asked to remove the existing app, **cancel**. Removing it can erase saved profiles. Check that you are using the original author certificate. Before switching phones or computers, export a private backup under **Settings → Backup and diagnostics** and import it on the new device. Never post that backup, its password or account details.
-
-## Update an existing copy
-
-Use the same signing identity as before. If you installed the public WGT manually, check for an update before installing another copy. The catalog can recognize it by its app ID.
-
-- **With TV-Store** — Open the store on your TV, find **Tmsa7 Player** and select **Update**. You can also turn on [automatic updates](#automatic-updates).
-- **With Apps2Samsung** — Select your TV, open **On the TV** and choose **Update** next to Tmsa7 Player if offered.
-- **Inside Tmsa7 Player 1.7.34 or later** — Press the update button in **Settings** to open the Tmsa7 Player page in TV-Store. If the store opens on its home page, search for **Tmsa7 Player**. If the store is unavailable, the button checks GitHub or shows the QR code for an available update. Scan it on your phone and [install the WGT](#manual-wgt-installation).
-
-On older versions, open TV-Store yourself. For automatic updates, leave TV-Store open and idle with [app updates enabled](#automatic-updates). Tmsa7 Player also checks GitHub about every 12 hours while active. That check never opens the store on its own.
-
-The catalog can take time to refresh. Compare the **Tizen version** in [Downloads](../README.md#downloads) with the installed version. Some releases only update other devices.
+> Use the original author certificate. If the TV refuses an in-place update, the installer may try to remove the app. **Cancel any removal prompt** to avoid losing saved profiles. Before switching phones or computers, export a private backup under **Settings → Backup and diagnostics** and import it on the new device. Never post that backup, its password or account details.
 
 ## Optional TV-Store setup
 
@@ -61,11 +66,16 @@ The catalog can take time to refresh. Compare the **Tizen version** in [Download
 4. Close Apps2Samsung on the phone or computer once setup is complete. Some TVs allow only one installer connection at a time.
 5. From the top of the TV-Store list, press **Up** to reach **Settings**. Review **Connect from Apps2Samsung** and **Install from a browser**. Turn off access you don’t use. If you keep the connection enabled, use **Devices that may connect** to select trusted devices. An empty selection allows any device on the local network.
 
-### Automatic updates
+## Automatic updates
 
-- Turn on **Update apps automatically** to install updates while TV-Store is open. **Choose the apps** defaults to **All**. To update just this player, select only **Tmsa7 Player**.
-- **Update TV-Store automatically** controls the store’s own updates separately.
-- **Update while TV-Store is closed** is experimental and depends on the TV’s firmware. Leave it off for normal use.
+After [setting up TV-Store](#optional-tv-store-setup), open it on your TV. At the top of the app list, press **Up** and open **Settings**. Automatic updates are off by default.
+
+1. Turn on **Update apps automatically**. This reveals **Choose the apps**.
+2. Open **Choose the apps**. For **Tmsa7 Player only**, select **None**, then switch on **Tmsa7 Player**. Leave **All** selected if you want every compatible app updated, including future installs.
+3. Turn on **Update TV-Store automatically** to keep the store itself up to date. If it closes during its own update, wait a minute and reopen it.
+4. Leave **Update while TV-Store is closed** off. This experimental option depends on your TV’s firmware.
+
+**For automatic updates to run**, close Apps2Samsung on your phone or computer, return to the TV-Store home screen and leave it open and idle. TV-Store refreshes its catalog about every 10 minutes while open. If an update fails, open **On the TV** and select **Update** next to Tmsa7 Player to see why.
 
 ## Manual WGT installation
 
