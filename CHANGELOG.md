@@ -1,5 +1,19 @@
 # Release notes
 
+## v2026.12.31-9 · Windows 2.18.15 · Live TV recovery
+
+Windows now tries additional channel paths on your original provider when a live stream stops at **HOST**. The player also recognizes more provider-issued playback tickets. Recovery is automatic for supported channels and uses your saved sign-in. There is no new prompt.
+
+Some services require the account password on a different server. This update keeps that password on the original provider. If playback still stops, hover over the message beside the channel name. Share only the app version, short error code and playback step.
+
+**Update on Windows** — Open **Settings → Check for updates**, then select **Install update**. The Windows installer is self-signed.
+
+The other five installers are unchanged.
+
+| Windows x64 | Samsung Tizen | LG webOS | Android mobile | Android TV | Fire TV |
+| --- | --- | --- | --- | --- | --- |
+| 2.18.15 | 1.7.26 | 1.4.11 | 1.2.7 | 2.10.11 | 1.0.14 |
+
 ## v2026.12.31-8 · Windows 2.18.14 · Live TV redirects
 
 Some providers switch a live channel from HTTP to HTTPS, then return an HTTP link for the next stream request. Windows now keeps eligible links on the verified HTTPS server. This also covers protected media links inside HTTPS playlists. Starting with HTTP still sends the initial request over HTTP. Use your provider’s HTTPS address when available.
