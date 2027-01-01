@@ -1,6 +1,7 @@
 # Explicitly include reviewed release documentation and previews only.
 *
 !/.github/
+!/.github/FUNDING.yml
 !/.github/ISSUE_TEMPLATE/
 !/assets/
 !/guides/

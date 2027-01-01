@@ -24,10 +24,12 @@ Open **Movies** or **Series** and choose **Continue Watching**. Select a saved t
 ## Subtitles and timing
 
 1. Play a movie or episode. Open **Subtitles / CC** in the player. On Fire TV, press **Up** or **Menu**. On Android TV, the **Menu** key is also a shortcut where available.
-2. Choose a built-in track, or select online search, pick a language and download a result. Match the episode and release if the service lists several versions. Check [what a search shares](PRIVACY.md#when-the-player-connects-to-other-services).
+2. First check the embedded tracks. On Windows choose **CC → Embedded subtitles** or press **C**. If your language is missing, choose online search, pick your language and download a result. Match the episode and release if the service lists several versions. Check [what a search shares](PRIVACY.md#when-the-player-connects-to-other-services).
 3. If the downloaded subtitles start too early or too late, wait for a clear line of dialogue. Open the subtitle menu and choose **Auto-sync** as you hear the line. The player compares subtitle timings locally when enough embedded cues are available.
 4. If you see a list, select the line you heard when you pressed **Auto-sync**. Take your time choosing. The player remembers the moment you pressed the button.
 5. Use the manual timing controls for fine adjustments. If the delay keeps changing, try a subtitle for another cut of the same film.
+
+Search can return multiple editions of the same translation. Check the release name and source. If one file is missing or out of sync, try a different release or provider. [How to switch Windows tracks](guides/windows.md#watching-and-subtitles).
 
 ## Manage profiles and updates
 

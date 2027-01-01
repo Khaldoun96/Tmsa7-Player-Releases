@@ -32,7 +32,7 @@ The player checks GitHub automatically. When an update is available, choose **Se
 
 Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Show the player controls and open the subtitle menu using the remote or pointer. In the catalog, move to a long name to see more of the title.
 
-For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+To download subtitles, search in your language. Try another source if a file is missing or the release name differs from yours. Results can include The Subtitle DB, OpenSubtitles, SubSense and Arabic Hub. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
 
 ## Interface preview
 

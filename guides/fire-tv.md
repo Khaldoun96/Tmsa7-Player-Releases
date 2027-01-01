@@ -47,7 +47,7 @@ If you only see **On GitHub**, open the latest **Fire TV APK** from the link abo
 
 Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Press **Up** or **Menu** during a movie or episode to open subtitles. Pause on a long catalog title to give it more room.
 
-For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+To download subtitles, search in your language. Try another source if a file is missing or the release name differs from yours. Results can include The Subtitle DB, OpenSubtitles, SubSense and Arabic Hub. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
 
 ## Interface preview
 

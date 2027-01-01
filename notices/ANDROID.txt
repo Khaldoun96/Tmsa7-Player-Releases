@@ -3,7 +3,7 @@ Tmsa7 Player | Android, Android TV and Fire TV
 
 Third-party software notices
 
-Applies to Android mobile 1.2.15, Android TV 2.10.20 and Fire TV 1.0.23.
+Applies to Android mobile 1.2.16, Android TV 2.10.21 and Fire TV 1.0.24.
 The following terms apply to the identified third-party components.
 Each component remains the property of its respective copyright holders.
 
@@ -73,7 +73,7 @@ External services
 -----------------
 
 Optional subtitle search uses external services including The Subtitle DB
-(thesubtitledb.org), Cinemeta and OpenSubtitles. A search sends the title
+(thesubtitledb.org), Cinemeta, SubSense and OpenSubtitles. A search sends the title
 or catalogue ID, relevant episode and language, and available file metadata.
 Timing alignment runs locally. No audio or video is uploaded for alignment.
 Service terms and rights to each subtitle apply separately. Use only material

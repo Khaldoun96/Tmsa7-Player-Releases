@@ -1,4 +1,4 @@
-Tmsa7 Player | Windows x64 2.18.24
+Tmsa7 Player | Windows x64 2.18.25
 ---------------------------------
 
 Third-party software notices
@@ -16,6 +16,7 @@ FFmpeg entry in LICENSES.chromium.html for its licensing information,
 including the GNU Lesser General Public License, version 2.1 or later.
 https://ffmpeg.org/
 
+Online sources include SubSense, The Subtitle DB and OpenSubtitles.
 Online subtitle services and individual subtitle files are governed by
 their own terms. Only access material you are authorized to use.
 

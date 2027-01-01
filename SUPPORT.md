@@ -20,3 +20,7 @@ Use the Issues tab of **Khaldoun96/Tmsa7-Player-Releases** on GitHub.
 **Back closes the series list after playback.** On Android TV 12 with player 2.10.7, I opened a series, played an episode and pressed Back once on the remote. I expected to return to the episode list. The player returned to the home screen instead. This happened twice in three attempts.
 
 This is a fictional example. If you shared a secret by mistake, [replace the exposed credential](SECURITY.md) immediately and remove the public copy. See [Privacy and your data](PRIVACY.md).
+
+## Support development
+
+[Buy Tmsa7 a coffee on Ko-fi](https://ko-fi.com/tmsa7player). PayPal is available at checkout. Contributions are optional and have no effect on features or support.

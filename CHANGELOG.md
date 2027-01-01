@@ -1,5 +1,11 @@
 # Release notes
 
+## v2027.01.02-1 · More subtitle choices
+
+- All six editions now look for additional matches through SubSense. When several catalogues have results, the first few choices show different sources. The selection depends on the title and language.
+- Samsung also searches OpenSubtitles and an Arabic subtitle catalogue. Releases that use the same name but have different download links stay selectable.
+- On Windows, open **CC → Embedded subtitles** or press **C** while watching a movie or episode. Choose a language, switch tracks or select **Off**. Supported text tracks are read during playback. You can still load an SRT or VTT file and adjust timing.
+
 ## v2027.01.01-3 · Continue Watching and subtitle timing
 
 All six editions now offer **Continue Watching**, online subtitle search and downloads, **Auto-sync** and manual timing for downloaded subtitles.

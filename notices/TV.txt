@@ -3,7 +3,7 @@ Tmsa7 Player | Samsung Tizen and LG webOS
 
 Platform and service information
 
-Applies to Samsung Tizen 1.7.36 and LG webOS 1.4.20.
+Applies to Samsung Tizen 1.7.37 and LG webOS 1.4.21.
 
 Samsung playback uses the AVPlay interface provided by the TV. LG playback
 uses the HTML video element provided by the webOS runtime. Device firmware
@@ -12,10 +12,9 @@ and system playback components are supplied by the device manufacturer.
 Online subtitle search
 ----------------------
 
-The Samsung and LG editions include integrations with Cinemeta and
-TheSubtitleDB. The LG edition also includes integrations with the
-OpenSubtitles add-on for Stremio, subtitles.website and the Arabic subtitle
-add-on at arabic-subtitle-stremio.lovable.app.
+Samsung and LG can use Cinemeta, The Subtitle DB, OpenSubtitles through
+Stremio, SubSense and the Arabic subtitle add-on at
+arabic-subtitle-stremio.lovable.app. LG can also use subtitles.website.
 
 These services are operated by third parties. Their terms and the rights
 to each subtitle file apply separately. Use only material you are

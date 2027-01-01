@@ -112,7 +112,7 @@ Open TV-Store on the TV, enable **Connect from Apps2Samsung** and use Apps2Samsu
 
 Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Press **OK** to show the player controls and open the subtitle menu. In the catalog, move to a long name to see more of the title.
 
-For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+To download subtitles, search in your language. Try another source if a file is missing or the release name differs from yours. Results can include The Subtitle DB, OpenSubtitles, SubSense and Arabic Hub. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
 
 ## Interface preview
 
