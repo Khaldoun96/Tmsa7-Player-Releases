@@ -18,4 +18,4 @@ The Windows app loads FFmpeg as a replaceable shared library. You may modify or 
 
 ## Online subtitles
 
-Subtitle sources include [The Subtitle DB](https://thesubtitledb.org/) on Samsung, LG, Windows and Android TV. Search results and availability depend on the language and service. Check the [privacy notice](PRIVACY.md) before searching.
+Subtitle sources include [The Subtitle DB](https://thesubtitledb.org/) on all six platforms. Search results and availability depend on the language and service. Check the [privacy notice](PRIVACY.md) before searching.

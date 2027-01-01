@@ -37,6 +37,12 @@ If you only see **On GitHub**, open the latest **Android Mobile APK** from the l
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
+## Watching and subtitles
+
+Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Tap the player to show its controls, then tap **CC**. Press and hold a cut-off catalog title to read its full name without starting playback.
+
+For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+
 ## Interface preview
 
 [![Android Mobile home screen with sample data](../assets/android.jpg)](../assets/android.mp4)

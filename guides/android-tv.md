@@ -42,6 +42,12 @@ If you only see **On GitHub**, use the [Downloader code](#install-with-your-remo
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
+## Watching and subtitles
+
+Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Open the player’s **Subtitles / CC** menu. On compatible remotes you can also press **Menu**. Pause on a long catalog title to give it more room.
+
+For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+
 ## Interface preview
 
 [![Android TV home screen with sample data](../assets/android-tv.jpg)](../assets/android-tv.mp4)

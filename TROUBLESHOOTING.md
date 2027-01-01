@@ -51,7 +51,9 @@ For support, include the app version, the short code and whether other channels 
 
 ## Why are subtitles missing?
 
-Check the player’s subtitle menu for a built-in track. Availability depends on the title and device. If online search is offered, verify the language, title, season and episode. An external service may be unavailable or have no match. See [Privacy](PRIVACY.md) before using online search.
+Play a movie or episode and open **Subtitles / CC**. If the video lacks an embedded track, search online and choose the correct language, title, season and episode. An external service may be unavailable or have no match. See [Privacy](PRIVACY.md) before searching.
+
+**Is the timing off?** First download and select a subtitle. Reopen the menu and choose [Auto-sync](SETUP.md#subtitles-and-timing) during dialogue. If asked, choose the line you just heard. A manual delay can fix a constant offset. If the problem returns after a scene change, look for subtitles matching your cut of the video.
 
 ## What if installation fails or the app disappears?
 

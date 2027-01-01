@@ -28,6 +28,12 @@ The player checks GitHub automatically. When an update is available, choose **Se
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
+## Watching and subtitles
+
+Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Show the player controls and open the subtitle menu using the remote or pointer. In the catalog, move to a long name to see more of the title.
+
+For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+
 ## Interface preview
 
 [![LG TV home screen with sample data](../assets/lg.jpg)](../assets/lg.mp4)

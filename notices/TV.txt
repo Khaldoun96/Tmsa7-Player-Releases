@@ -3,7 +3,7 @@ Tmsa7 Player | Samsung Tizen and LG webOS
 
 Platform and service information
 
-Applies to Samsung Tizen 1.7.22 and LG webOS 1.4.7.
+Applies to Samsung Tizen 1.7.36 and LG webOS 1.4.20.
 
 Samsung playback uses the AVPlay interface provided by the TV. LG playback
 uses the HTML video element provided by the webOS runtime. Device firmware

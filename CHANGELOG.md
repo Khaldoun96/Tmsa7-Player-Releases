@@ -1,5 +1,22 @@
 # Release notes
 
+## v2027.01.01-3 · Continue Watching and subtitle timing
+
+All six editions now offer **Continue Watching**, online subtitle search and downloads, **Auto-sync** and manual timing for downloaded subtitles.
+
+- **Samsung, LG and Fire TV** now keep a Continue Watching list for movies and series. Pick up a film or go to the next episode on the same device.
+- **Android phones, tablets and Fire TV** now let you find and download subtitles directly from the player.
+- **All six editions** give longer channel, category and episode names more room. On a phone, press and hold a cut-off title. On Windows, hover over it. On TV, pause on the item with your remote.
+- A small, optional Ko-fi invitation can appear after watching. It leaves playback uninterrupted. The player remains free.
+
+**Try Auto-sync** during dialogue. Choose a downloaded subtitle, reopen the subtitle menu and select **Auto-sync**. The player compares available caption timings on your device. If it needs a reference, choose the line you just heard. You can still adjust the delay manually. Availability depends on the video and the subtitle service.
+
+**Versions** · Samsung 1.7.36 · LG 1.4.20 · Windows 2.18.24 · Android mobile 1.2.15 · Android TV 2.10.20 · Fire TV 1.0.23
+
+Open **Settings → Check for updates** or follow the [installation guides](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads). Update over your existing installation to keep local data. Samsung and LG use their TV installation tools. The Windows installer is self-signed. Keep system protections enabled.
+
+[How to use subtitles](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/SETUP.md#subtitles-and-timing) · [Privacy](https://github.com/Khaldoun96/Tmsa7-Player-Releases/blob/main/PRIVACY.md) · [FFmpeg source](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/download/v2027.01.01-3/FFmpeg-source-electron-45.8.3.zip)
+
 ## v2027.01.01-2 · Windows 2.18.23
 
 On standard Windows installations, Tmsa7 Player now installs a verified update when you close the app. It waits until you finish watching. If you prefer to install updates yourself, turn off **Install updates when I close the app** in **Settings**.

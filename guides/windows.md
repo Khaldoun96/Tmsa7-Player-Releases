@@ -30,6 +30,12 @@ If you only see **On GitHub**, download the EXE above and run it under the same 
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
 
+## Watching and subtitles
+
+Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Select **CC** in the player. You can also load a local SRT or VTT file. Hover over a cut-off catalog title or move to it with the keyboard to read its full name.
+
+For a movie or episode, search for subtitles in your language and download a result. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
+
 ## Interface preview
 
 [![Windows home screen with sample data](../assets/windows.jpg)](../assets/windows.mp4)

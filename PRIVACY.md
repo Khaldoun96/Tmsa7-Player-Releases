@@ -6,13 +6,15 @@ Tmsa7 Player is free. You can use it without a central Tmsa7 account, device reg
 
 The player saves profiles, preferences, favorites and viewing progress in local app storage. Profiles can contain provider credentials or playlist links with embedded access tokens. The Windows player can also index local media you select.
 
+Continue Watching uses local playback positions and identifiers. On Samsung, a session-only profile loses progress when you close the app. A saved profile can retain a small list of identifiers and positions even when its full catalog is cleared. Auto-sync works locally with subtitle timings and, when needed, your choice of a line. It does not upload audio or record your microphone.
+
 Anyone with access to your device may be able to use saved profiles. Remove them in **Settings** before handing the device to someone else. Removing a local profile leaves your separate provider account in place. There is no Tmsa7 cloud backup to restore a lost profile.
 
 ## When the player connects to other services
 
 - **Your provider** receives requests for sign-in, listings, guides and playback. A Stalker portal may receive the MAC address you enter. Providers and the servers they link to for media or artwork can see your IP address and the requested resources.
 - **Connection security** depends on the source. Prefer [HTTPS](https://developer.mozilla.org/en-US/docs/Web/Security/Practical_implementation_guides/TLS) when your provider offers it. Plain HTTP can expose credentials, links and viewing requests in transit.
-- **Online subtitles** on Samsung, LG, Windows and Android TV can send a title or media ID, language, season and episode to external services. Searches can contact several services at once. Cinemeta can resolve the title. The Subtitle DB supplies results. LG, Windows and Android TV can also use OpenSubtitles through Stremio, subtitles.website and an Arabic subtitle add-on hosted at `arabic-subtitle-stremio.lovable.app`. Depending on the platform and file, a request can include the filename, file size or video hash. A filename can contain personal details. Restoring a saved subtitle selection can reconnect to those services.
+- **Online subtitles** on all six platforms can send a title or media ID, language, season and episode to external services. Searches can contact several services at once. Cinemeta can resolve the title. The Subtitle DB supplies results. LG, Windows, Android phones and tablets, Android TV and Fire TV can also use OpenSubtitles through Stremio, subtitles.website and an Arabic subtitle add-on hosted at `arabic-subtitle-stremio.lovable.app`. Depending on the platform and file, a request can include the filename, file size or video hash. A filename can contain personal details. Restoring a saved subtitle selection can reconnect to those services.
 - **Update checks** read a shared `versions.json` file from `raw.githubusercontent.com` shortly after launch and about every 12 hours while the app is visible. A failed check can retry after 15 minutes. You can also check in Settings. The player compares versions locally. The check sends no provider details, device ID, viewing history or installed app version.
 - **Update downloads** on Windows, Android and Fire TV contact GitHub and its release asset servers when a newer build is available. The file request identifies the platform and release. A verified installer is cached locally for you to open. On Android and Fire TV the app asks before starting a metered download. On Samsung and LG, scanning a download QR code opens the public file link on your phone. The QR code contains no account or TV identifier.
 
@@ -23,6 +25,8 @@ GitHub hosts the installer files, documentation, example images and videos, chec
 The player does not require a GitHub account. If you follow a link to a third-party installer or guide, that service handles your visit under its own terms.
 
 ## Project support
+
+The GitHub editions can show a brief invitation to support the project after watching. Local counters and dates limit reminders to four in a rolling year, at least 90 days apart. After the first invitation you can switch off **Support reminders** in Settings. Opening the link or scanning its QR code takes you to [Ko-fi](https://ko-fi.com/tmsa7player), which handles the visit and any payment with its payment provider. Tmsa7 Player does not receive payment details or track whether you donated. All features are available free.
 
 Tmsa7 maintains this project on GitHub. If you open an issue, GitHub publishes your account name, message and attachments. We use these reports to answer questions, reproduce problems and improve the player. Reports can remain visible after an issue closes. Other people can copy public content.
 

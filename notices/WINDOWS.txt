@@ -1,4 +1,4 @@
-Tmsa7 Player | Windows x64 2.18.9
+Tmsa7 Player | Windows x64 2.18.24
 ---------------------------------
 
 Third-party software notices
