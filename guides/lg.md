@@ -2,6 +2,8 @@
 
 **webOS with LG Developer Mode** · Use a computer or an Android phone on the same home network as your TV.
 
+> **Using an iPhone or iPad?** Aphanes currently supports Android and Windows only. Follow the [Windows PC steps](#install-from-one-device) to install and update Tmsa7 Player on your TV. No Android phone is required.
+
 ## Set up the TV
 
 1. **[Download the LG IPK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-lg.ipk)** on your computer or Android phone.
@@ -10,8 +12,9 @@
 
 ## Install from one device
 
-- **Computer** — Open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add the TV in **Developer Mode** using its IP address and passphrase. Choose **Apps → Install** and select **Tmsa7-Player-lg.ipk**.
-- **Android phone** — Open [Aphanes webOS Dev Mode Manager](https://github.com/symonxdd/aphanes/releases). Add the TV using its IP address and case-sensitive passphrase. Choose the option to install a local IPK and select **Tmsa7-Player-lg.ipk**. Restore any temporary installation permission on the phone.
+- **Windows PC** — Download **Aphanes Desktop** from [Aphanes releases](https://github.com/symonxdd/aphanes/releases). Open it and pair the TV using the IP address and passphrase shown in Developer Mode. Choose the local IPK option and select **Tmsa7-Player-lg.ipk**.
+- **Windows, macOS or Linux** — Open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add the TV in **Developer Mode** using its IP address and passphrase. Choose **Apps → Install** and select **Tmsa7-Player-lg.ipk**.
+- **Android phone** — Download the **Android APK** from [Aphanes releases](https://github.com/symonxdd/aphanes/releases) and open the app. Add the TV using its IP address and case-sensitive passphrase. Choose the option to install a local IPK and select **Tmsa7-Player-lg.ipk**. Restore any temporary installation permission on the phone.
 
 After installation, open **Tmsa7 Player** on the TV and [add your first source](../SETUP.md). You can disconnect the phone or computer.
 
