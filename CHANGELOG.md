@@ -1,5 +1,13 @@
 # Release notes
 
+## v2027.01.01-2 · Windows 2.18.23
+
+On standard Windows installations, Tmsa7 Player now installs a verified update when you close the app. It waits until you finish watching. If you prefer to install updates yourself, turn off **Install updates when I close the app** in **Settings**.
+
+**Coming from 2.18.22 or earlier?** Open **Settings** and select **Install update** once to get this version. Windows may ask for administrator approval on an all-users installation. Portable, custom and ambiguous installations stay manual.
+
+The other five editions are unchanged.
+
 ## v2027.01.01-1 · Faster playlists and more reliable playback
 
 This update covers all six editions. Keep your existing installation and update it in place.

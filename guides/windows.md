@@ -10,7 +10,11 @@
 
 ## Updates
 
-Open **Settings** in Tmsa7 Player. The installer downloads in the background. Select **Install update** when you are ready to close the player and start setup.
+**Upgrading from 2.18.22 or earlier?** Open **Settings** and select **Install update** once when the download is ready.
+
+From **2.18.23**, standard installations download and verify each update in the background. Close the app normally when you finish watching to start setup. Windows may ask for administrator approval if you installed for all users.
+
+To choose when to install, turn off **Install updates when I close the app** in **Settings**. You can still select **Install update** there. Portable copies, custom locations and installations where the app cannot determine the correct copy use manual updates.
 
 If you only see **On GitHub**, download the EXE above and run it under the same Windows account. Keep the previous installation scope so the installer updates your existing copy.
 
