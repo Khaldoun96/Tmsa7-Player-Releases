@@ -1,5 +1,11 @@
 # Release notes
 
+## v2027.01.02-2 · Jellyfin and movie details
+
+- Add a Jellyfin server with your account or Quick Connect. Browse movies and series alongside IPTV or keep each library separate. Live TV continues to use IPTV.
+- Open a movie to view its synopsis, cast and available versions. Choose a matching IPTV or Jellyfin copy, review audio, subtitles and supported quality settings, then play or resume. Playback progress stays with the selected source.
+- Search Tmsa7 and permitted Jellyfin subtitle providers together. For a linked IPTV movie, the player can search your server when it identifies a matching title and year or IMDb ID. Availability depends on your server and account permissions.
+
 ## v2027.01.02-1 · More subtitle choices
 
 - All six editions now look for additional matches through SubSense. When several catalogues have results, the first few choices show different sources. The selection depends on the title and language.

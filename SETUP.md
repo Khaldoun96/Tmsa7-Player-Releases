@@ -6,6 +6,7 @@ The app starts with an empty library. After installing the [right edition for yo
 
 ## Choose a sign-in method
 
+- **[Jellyfin](#connect-jellyfin)** — Connect to a home or remote server with your account or Quick Connect.
 - **Xtream Codes** — If you received a server address, username and password, enter each in its own field. Include the port if your provider specifies one.
 - **M3U URL** — Paste the full M3U or M3U8 link. Preserve the path and everything after the question mark. Links can contain private credentials.
 - **Stalker / MAG** — Enter your authorized portal URL and the MAC address registered with that provider. Contact the provider privately if either is missing. This address is separate from the player itself.
@@ -17,11 +18,28 @@ The app starts with an empty library. After installing the [right edition for yo
 2. Check the address and select **Connect**. Use your provider’s HTTPS address when available. Plain HTTP can expose credentials and traffic to others on the network.
 3. Choose **Live TV**, **Movies** or **Series**. Available sections depend on your source. A playlist may contain only live channels.
 
+## Connect Jellyfin
+
+1. Choose **Jellyfin** on the first screen or in **Settings → Add another account**.
+2. Enter the complete server address, including any port and path. For example, `https://media.example.org/jellyfin`. For a server outside your home, use an HTTPS address that your device can reach. A home network address usually works only on that network.
+3. Enter your Jellyfin username and password. If the server allows **Quick Connect**, you can approve the code from another signed-in Jellyfin app instead. Keep the code private.
+4. Open **Movies** or **Series**. Live TV uses your IPTV account.
+
+When you have one IPTV account and one Jellyfin account, their libraries can appear together automatically. In playback settings, choose a specific partner if you have several accounts, or select **Separate** to keep them independent. In a combined library, opening an IPTV movie can send its title to Jellyfin to look for another copy.
+
+## Choose a movie
+
+Select a movie to open its details. Switch between matching IPTV and Jellyfin copies at the top. If a Jellyfin movie has several files, choose a version first. Availability of artwork, cast, audio, text tracks and quality controls depends on the source and device. A language preference applies when a matching track is available.
+
+Choose **Play**, **Resume** or **Start over**. Changing the source keeps each copy’s progress separate. **Back** returns to the previous movie or list.
+
 ## Continue Watching
 
-Open **Movies** or **Series** and choose **Continue Watching**. Select a saved title to resume. After a completed episode, you may see the next episode when one is available. Progress belongs to your profile on this device. Keep the same installation and source. A title removed by your provider may disappear from the list. Live channels do not have a resume position.
+Open **Movies** or **Series** and choose **Continue Watching**. Open a saved movie and choose **Resume**, or select an episode to continue. After a completed episode, you may see the next episode when one is available. IPTV progress belongs to your profile on this device. Jellyfin can resume across devices signed into the same server account, subject to the server’s watch history settings. Keep the same installation and source. A title removed by your provider may disappear from the list. Live channels do not have a resume position.
 
 ## Subtitles and timing
+
+Jellyfin text tracks can be selected on the movie page. Online searches in the player also show results from Jellyfin providers when the server allows it. A linked IPTV movie can use this search if the IMDb ID or the title and year match. Choosing an online result loads it in the player without adding a file to the server library.
 
 1. Play a movie or episode. Open **Subtitles / CC** in the player. On Fire TV, press **Up** or **Menu**. On Android TV, the **Menu** key is also a shortcut where available.
 2. First check the embedded tracks. On Windows choose **CC → Embedded subtitles** or press **C**. If your language is missing, choose online search, pick your language and download a result. Match the episode and release if the service lists several versions. Check [what a search shares](PRIVACY.md#when-the-player-connects-to-other-services).

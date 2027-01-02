@@ -49,7 +49,13 @@ All six editions can try other paths on the original provider for eligible Xtrea
 
 For support, include the app version, the short code and whether other channels work. Keep stream URLs, credentials and provider details private.
 
+## Why is my Jellyfin library missing?
+
+Check the server address, including the port and any path, on the same device. Ask the owner for a reachable HTTPS address and confirm your Jellyfin account can see the library. Quick Connect must be enabled on the server. Select a partner in playback settings to combine accounts. Live TV uses IPTV.
+
 ## Why are subtitles missing?
+
+A Jellyfin server can expose existing text tracks even when it does not allow your account to search its subtitle providers. The player’s other subtitle sources remain available. On IPTV, the Jellyfin search also requires a linked account and a reliable match for the movie.
 
 Play a movie or episode and open **Subtitles / CC**. If the video lacks an embedded track, search online and choose the correct language, title, season and episode. An external service may be unavailable or have no match. See [Privacy](PRIVACY.md) before searching.
 

@@ -4,7 +4,7 @@
 
 This is the official download and support repository for Tmsa7 Player. All six editions are free. The application source is private.
 
-On all six platforms you can resume movies and episodes on the same device, find subtitles by language, download them in the player and use Auto-sync or adjust their timing by hand. [See how subtitles work](SETUP.md#subtitles-and-timing).
+All six editions support IPTV and [Jellyfin](SETUP.md#connect-jellyfin). Browse the libraries together or separately. You can choose a movie source, resume playback, find subtitles by language, download them in the player and use Auto-sync or adjust their timing by hand. [See how subtitles work](SETUP.md#subtitles-and-timing).
 
 ## Get in touch
 
