@@ -55,7 +55,7 @@ Tmsa7 Player starts with an empty library. You supply your own authorized media.
 
 Select a movie to read its story and choose a source, audio and subtitles. For a quick return, [Continue Watching](SETUP.md#continue-watching) resumes playback in one click. **Watch History** opens details for a movie or episode you watched.
 
-Open **Subtitles / CC** during playback to search by language. When available, results include subtitle providers from your Jellyfin server. If the lines arrive early or late, [sync them during dialogue](SETUP.md#subtitles-and-timing).
+Open **Subtitles** on the movie page to choose a track or search by language before you press Play. You can also use **CC** while watching. When available, results include subtitle providers from your Jellyfin server. If the lines arrive early or late, [sync them during dialogue](SETUP.md#subtitles-and-timing).
 
 ![Example film library showing categories, search and favorites](assets/samsung-catalog.jpg)
 

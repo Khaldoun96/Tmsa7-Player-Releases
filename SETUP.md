@@ -57,7 +57,16 @@ IPTV progress belongs to the profile on this device. Jellyfin can resume across 
 
 Downloaded subtitles move with the playback controls and return to their usual position when the controls hide. Use the timing controls only if you need to change when a line appears.
 
-Jellyfin text tracks can be selected on the movie page. Online searches in the player also show results from Jellyfin providers when the server allows it. A linked IPTV movie can use this search if the IMDb ID or the title and year match. Choosing an online result loads it in the player without adding a file to the server library.
+**Before you play a movie**
+
+1. If both IPTV and Jellyfin have the movie, select the source and version first. Switching either clears any subtitle file you prepared for the previous copy.
+2. Open **Subtitles**. Choose a listed track, **Automatic** or **Off**. If the stream only reveals its tracks after playback starts, choose a preferred language here and check **CC** while watching.
+3. For an online subtitle, choose **Search** and a language, then select a result. Opening the movie page alone does not start a subtitle search.
+4. To use your own SRT or WebVTT file, choose **Add subtitle file** on Windows or on Android and Fire TV devices with a compatible file picker. Samsung and LG support online search and do not have a local file picker.
+
+Online searches on the movie page and in the player can include results from Jellyfin providers when the server allows it. A linked IPTV movie can use this search if the IMDb ID or the title and year match. Choosing an online result loads it in the player without adding a file to the server library.
+
+**During playback**
 
 1. Play a movie or episode. Open **Subtitles / CC** in the player. On Fire TV, press **Up** or **Menu**. On Android TV, the **Menu** key is also a shortcut where available.
 2. First check the embedded tracks. On Windows choose **CC → Embedded subtitles** or press **C**. If your language is missing, choose online search, pick your language and download a result. Match the episode and release if the service lists several versions. Check [what a search shares](PRIVACY.md#when-the-player-connects-to-other-services).

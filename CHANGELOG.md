@@ -1,5 +1,12 @@
 # Release notes
 
+## v2027.01.02-8 · Tmsa7 Player 3.0.3
+
+- Open **Subtitles** on the movie page to choose a track, search by language or prepare a download before you play. Results can include Jellyfin providers when the server allows it. Search starts only when you choose a language.
+- Open a local SRT or WebVTT file on Windows or on Android and Fire TV devices with a compatible file picker. Use **CC** during playback to adjust timing, sync or switch tracks.
+- Home and account lists hide server addresses. Accounts with matching names are numbered. Find provider credits under **Media & playback → Subtitle sources**.
+- Refreshed menus, prompts and the optional support invitation. Touch menus open without a highlighted first row. Keyboard and TV focus stays visible.
+
 ## v2027.01.02-7 · Tmsa7 Player 3.0.2
 
 Connect your Jellyfin library, your IPTV service or both. Browse them together or keep them separate. No channels, media or subscriptions are included.
