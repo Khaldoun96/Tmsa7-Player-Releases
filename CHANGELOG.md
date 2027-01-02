@@ -1,5 +1,15 @@
 # Release notes
 
+## v2027.01.02-12 · Tmsa7 Player 3.1.3
+
+**Tmsa7 Player 3.1.3** brings a new blue palette to all six platforms.
+
+- Live TV has a subtle petrol-blue tint. Movies and Series use distinct shades of blue so they’re easier to tell apart.
+- Settings, sign-in and library screens now use matching navy tones.
+- TV apps still use pre-rendered artwork to keep navigation lightweight.
+
+Player controls, library layout, accounts and playback settings stay the same.
+
 ## v2027.01.02-11 · Android Mobile 3.1.2
 
 **Android Mobile 3.1.2** makes the phone player easier to use in every language.
