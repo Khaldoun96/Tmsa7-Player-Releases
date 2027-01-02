@@ -1,5 +1,15 @@
 # Release notes
 
+## v2027.01.02-11 · Android Mobile 3.1.2
+
+**Android Mobile 3.1.2** makes the phone player easier to use in every language.
+
+- Rotation, picture-in-picture and more options stay at the top left. The title and back arrow stay at the top right, including in Arabic.
+- The play and pause icons now sit directly over the video, without a dark background or ring.
+- Touch lock sits beside the top controls. A solid padlock shows when it’s locked. Tap the video to reveal it, then tap the lock to unlock.
+
+Android TV, Fire TV, Windows, Samsung and LG remain at 3.1.1. Their downloads are unchanged.
+
 ## v2027.01.02-10 · Tmsa7 Player 3.1.1
 
 **Tmsa7 Player 3.1.1** is available for Android Mobile, Android TV, Fire TV, Windows, Samsung and LG.

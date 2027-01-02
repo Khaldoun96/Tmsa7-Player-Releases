@@ -43,7 +43,7 @@ Tap the picture to show the controls. **Smart** follows your phone while you bro
 
 | To do this | Use this control |
 |---|---|
-| Prevent accidental touches | Tap the padlock. To unlock, tap the video once to reveal the lock, then tap the lock. System gestures and hardware volume keys still work. |
+| Prevent accidental touches | Tap the open padlock at the top left. It fills when touch is locked. The title and back arrow stay at the top right in every language. To unlock, tap the video once to reveal the lock, then tap the lock. System gestures and hardware volume keys still work. |
 | Watch over another app | Tap picture-in-picture on supported Android 8+ devices. Expand the window to return. If Android blocks it, allow picture-in-picture for Tmsa7 Player in system settings. |
 | Listen with the screen off | Choose **⋯ → Play in background**, then press Home or turn off the screen. Use the Android media controls to pause, resume or stop. Leaving playback turns the option off. |
 | Pause after a delay | Choose **⋯ → Sleep timer** and select a duration. Choose **Off** to cancel. |
