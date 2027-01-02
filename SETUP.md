@@ -43,7 +43,7 @@ Open **Movies** or **Series**. Choose **Continue Watching** to resume a title im
 
 ### Card options
 
-Use **⋯** on a card or right-click it on Windows. On a TV with a compatible remote, try **Menu** or **Info** on the card. You can also use just the arrows and **OK**.
+The date or time left appears across the top of the cover. Choose **⋯** in the opposite corner to see your progress and card actions. On Windows you can also right-click the cover. On a TV with a compatible remote, try **Menu** or **Info** on the card. You can also use just the arrows and **OK**.
 
 1. Move up from the first row to Search.
 2. Press **Right** (**Left** in Arabic) to highlight **⋯ Options** and press **OK**.
@@ -66,6 +66,10 @@ Jellyfin text tracks can be selected on the movie page. Online searches in the p
 5. Use the manual timing controls for fine adjustments. If the delay keeps changing, try a subtitle for another cut of the same film.
 
 Search can return multiple editions of the same translation. Check the release name and source. If one file is missing or out of sync, try a different release or provider. [How to switch Windows tracks](guides/windows.md#watching-and-subtitles).
+
+## Playback switches
+
+In **Settings → Playback & libraries**, change **Resume playback** or **Play next episode** with a tap, click or **OK**. With a remote, use **Left** or **Right** to move the switch. Blue means on and gray means off. Choose **Save** to keep changes for this profile, or **Cancel** to discard them.
 
 ## Manage profiles and updates
 

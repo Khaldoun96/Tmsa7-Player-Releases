@@ -1,5 +1,14 @@
 # Release notes
 
+## v2027.01.02-5 · Tmsa7 Player 3.0.0
+
+One version number now covers all six devices. Update the copy you already use to keep your saved profiles.
+
+- **Watch History** shows dates directly over the artwork. The three dots still have a generous tap area and open a menu with playback progress, details, favorites and other actions.
+- **Continue Watching** still resumes in one click. On a TV, use **⋯ Options** next to Search to open card actions with a basic remote.
+- **Playback & libraries** has switches for resuming and playing the next episode. Tap a switch or press **OK**. Arrow keys move the switch in the direction you choose. Select **Save** to keep your changes.
+- A canceled episode check can run again on your next visit. Cards stay visible if the device cannot save a removal. Focus stays in view on small screens.
+
 ## v2027.01.02-4 · One-click resume and Watch History
 
 - Pick a movie or episode in **Continue Watching** to start where you stopped. The player remembers the source and tries to restore your track choices when available. A finished episode can make way for the next one.
