@@ -1,6 +1,6 @@
 # Android phones and tablets
 
-**Android 6 or later.** This edition uses touch controls and opens in landscape. For a TV remote, use [Android TV](android-tv.md).
+**Android 6 or later.** This edition supports touch controls and both screen orientations. For a TV remote, use [Android TV](android-tv.md).
 
 1. On your phone or tablet, **[download the Android Mobile APK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android.apk)**.
 2. Tap the completed download, or open **Files → Downloads** and tap the APK.
@@ -36,6 +36,20 @@ Open **Settings → Check for updates** in Tmsa7 Player. The APK downloads autom
 If you only see **On GitHub**, open the latest **Android Mobile APK** from the link above and choose **Update**. Keep your existing copy if the device reports a [signature mismatch](https://developer.android.com/google/play/app-updates) or asks you to uninstall. Removing the app can erase profiles.
 
 [All devices](../README.md#downloads) · [Get help](../SUPPORT.md)
+
+## Player controls
+
+Tap the picture to show the controls. **Smart** follows your phone while you browse and opens channels, movies and episodes in landscape. Tap **Rotate** to turn the picture for this viewing session. For a permanent choice, open **Settings → Playback & libraries → Screen orientation**. Tap to cycle through **Smart**, **Follow device**, **Always landscape** and **Always portrait**, then choose **Save**.
+
+| To do this | Use this control |
+|---|---|
+| Prevent accidental touches | Tap the padlock. To unlock, tap the video once to reveal the lock, then tap the lock. System gestures and hardware volume keys still work. |
+| Watch over another app | Tap picture-in-picture on supported Android 8+ devices. Expand the window to return. If Android blocks it, allow picture-in-picture for Tmsa7 Player in system settings. |
+| Listen with the screen off | Choose **⋯ → Background audio**, then press Home or turn off the screen. Use the Android media controls to pause, resume or stop. Leaving playback turns the option off. |
+| Pause after a delay | Choose **⋯ → Sleep timer** and select a duration. Choose **Off** to cancel. |
+| Fit, crop or stretch | Choose **⋯ → Video size**. Fit preserves the entire image. |
+| Adjust brightness or volume | Swipe up or down on the left for screen brightness or on the right for media volume. |
+| Skip ten seconds in a movie or episode | Double-tap the left or right side. Double-tap the middle to play or pause. |
 
 ## Watching and subtitles
 

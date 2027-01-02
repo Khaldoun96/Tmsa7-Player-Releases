@@ -1,5 +1,18 @@
 # Release notes
 
+## v2027.01.02-9 · Android Mobile 3.1.0
+
+**Android Mobile 3.1.0** is the only new app in this release. Install it over your existing Android Mobile copy to keep your profiles.
+
+- Browse in portrait or landscape. Smart rotation opens videos in landscape and restores your browsing orientation when you go back. Tap Rotate for a temporary change.
+- Tap the padlock to block accidental touches. Tap the picture to reveal the lock again, then tap it to unlock.
+- Use picture-in-picture on supported phones, or enable background audio from **⋯** to listen with the screen off. Audio is off by default outside the app.
+- Swipe vertically on the left for brightness or on the right for volume. **⋯** also includes video sizing and a sleep timer.
+
+[Phone controls and settings](guides/android.md#player-controls)
+
+Windows, Samsung, LG, Android TV and Fire TV remain at 3.0.3. Their downloads are unchanged.
+
 ## v2027.01.02-8 · Tmsa7 Player 3.0.3
 
 - Open **Subtitles** on the movie page to choose a track, search by language or prepare a download before you play. Results can include Jellyfin providers when the server allows it. Search starts only when you choose a language.
