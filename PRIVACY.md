@@ -6,7 +6,7 @@ Tmsa7 Player is free. You can use it without a central Tmsa7 account, device reg
 
 The player saves profiles, preferences, favorites and viewing progress in local app storage. Profiles can contain provider credentials or playlist links with embedded access tokens. The Windows player can also index local media you select.
 
-For IPTV, Continue Watching uses local playback positions and identifiers. On Samsung, a session-only profile loses progress when you close the app. A saved profile can retain a small list of identifiers and positions even when its full catalog is cleared. Auto-sync works locally with subtitle timings and, when needed, your choice of a line. It does not upload audio or record your microphone.
+Continue Watching and Watch History can store a limited list of titles, movie and episode identifiers, playback positions, times, completion status, artwork references and track choices locally for each profile. Removing a card affects only the selected list on this device. It does not erase playback history on Jellyfin. On Samsung, a session-only profile loses progress when you close the app. A saved profile can retain a small list of identifiers and positions even when its full catalog is cleared. Auto-sync works locally with subtitle timings and, when needed, your choice of a line. It does not upload audio or record your microphone.
 
 Anyone with access to your device may be able to use saved profiles. Remove them in **Settings** before handing the device to someone else. Removing a local profile leaves your separate provider account in place. There is no Tmsa7 cloud backup to restore a lost profile.
 

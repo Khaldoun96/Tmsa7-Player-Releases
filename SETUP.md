@@ -35,7 +35,23 @@ Choose **Play**, **Resume** or **Start over**. Changing the source keeps each co
 
 ## Continue Watching
 
-Open **Movies** or **Series** and choose **Continue Watching**. Open a saved movie and choose **Resume**, or select an episode to continue. After a completed episode, you may see the next episode when one is available. IPTV progress belongs to your profile on this device. Jellyfin can resume across devices signed into the same server account, subject to the server’s watch history settings. Keep the same installation and source. A title removed by your provider may disappear from the list. Live channels do not have a resume position.
+Open **Movies** or **Series**. Choose **Continue Watching** to resume a title immediately or **Watch History** to open its details first.
+
+- **Continue Watching** generally picks up a new title after two minutes of playback. You get one place in each series. When an episode ends, the next available one can take its place. Rewatching an older episode keeps your later place in the series. Use **Back** to return to the list.
+- **Watch History** includes finished titles. Look for the date and episode number. Replaying a movie or episode updates its entry. Older saved lists may have less information.
+- A movie selected in the regular catalog still opens its details. Recent live channels tune in directly and have no resume point.
+
+### Card options
+
+Use **⋯** on a card or right-click it on Windows. On a TV with a compatible remote, try **Menu** or **Info** on the card. You can also use just the arrows and **OK**.
+
+1. Move up from the first row to Search.
+2. Press **Right** (**Left** in Arabic) to highlight **⋯ Options** and press **OK**.
+3. Highlight a title and press **OK** to open its menu. **Back** cancels the selection.
+
+Choose **View details**, **Start over**, change favorites or mark a title as watched. **Remove from Continue Watching** hides the card and keeps the history entry. **Remove from history** hides the local entry without resetting your resume point or clearing the server’s history.
+
+IPTV progress belongs to the profile on this device. Jellyfin can resume across devices on the same server account, subject to server settings. The player tries to use the same source and restore available audio and subtitle choices. Missing files, unavailable tracks and removed titles can affect playback. Keep the same installation and profile.
 
 ## Subtitles and timing
 

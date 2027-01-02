@@ -44,7 +44,9 @@ If you only see **On GitHub**, use the [Downloader code](#install-with-your-remo
 
 ## Watching and subtitles
 
-Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Open the player’s **Subtitles / CC** menu. On compatible remotes you can also press **Menu**. Pause on a long catalog title to give it more room.
+In **Movies** or **Series**, [Continue Watching](../SETUP.md#continue-watching) resumes immediately. **Watch History** opens details. For card actions, use **⋯ Options** beside Search, then choose a title with **OK**.
+
+ Open the player’s **Subtitles / CC** menu. On compatible remotes you can also press **Menu**. Pause on a long catalog title to give it more room.
 
 To download subtitles, search in your language. Try another source if a file is missing or the release name differs from yours. Results can include The Subtitle DB, OpenSubtitles, SubSense and Arabic Hub. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.
 

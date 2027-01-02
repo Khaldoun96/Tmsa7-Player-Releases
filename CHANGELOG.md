@@ -1,5 +1,12 @@
 # Release notes
 
+## v2027.01.02-4 · One-click resume and Watch History
+
+- Pick a movie or episode in **Continue Watching** to start where you stopped. The player remembers the source and tries to restore your track choices when available. A finished episode can make way for the next one.
+- **Watch History** opens the details of the movie or episode you watched. Check dates, revisit finished titles and replay older episodes without losing your place in the series.
+- Use **⋯** for details, favorites, starting over, marking as watched or removing a card. On TV, use **Options** beside Search, then choose the card. No long press needed.
+- Removing a card from one list leaves the other list alone. Ordinary movie selections still open details and recent live channels still tune in directly.
+
 ## v2027.01.02-3 · Compact movie controls and smoother subtitles
 
 - Open a movie to find playback and track controls together. Switch between matching IPTV and Jellyfin copies at the top. Pick the version, audio, subtitles and quality from the small buttons below Play. Available options depend on the source and device.

@@ -32,7 +32,9 @@ If you only see **On GitHub**, download the EXE above and run it under the same 
 
 ## Watching and subtitles
 
-Open **Movies** or **Series** and choose **Continue Watching** to resume on this device. Select **CC** in the player. You can also load a local SRT or VTT file. Hover over a cut-off catalog title or move to it with the keyboard to read its full name.
+In **Movies** or **Series**, [Continue Watching](../SETUP.md#continue-watching) resumes immediately. **Watch History** opens details. Click **⋯** or right-click the card for options.
+
+Select **CC** in the player. You can also load a local SRT or VTT file. Hover over a cut-off catalog title or move to it with the keyboard to read its full name.
 
 Press **C** or open **CC → Embedded subtitles**. Choose a language to switch tracks, or select **Off**. The player can read text tracks in supported MKV and MP4 videos as well as HLS subtitles. Image-based tracks and some streaming formats may be unavailable.
 
