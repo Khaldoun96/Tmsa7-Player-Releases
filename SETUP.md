@@ -1,6 +1,6 @@
 # Add your first source
 
-The app starts with an empty library. After installing the [right edition for your device](README.md#downloads), open Tmsa7 Player. You need a source you are authorized to use. Windows also supports video folders on your computer.
+The app starts with an empty library. After installing the [right edition for your device](README.md#downloads), connect a Jellyfin server, an IPTV service or both. You can browse them together or keep them separate. Use only sources you have permission to access. Windows also supports local video folders.
 
 > **Enter access details only in the player.** A playlist link can include a password. You can start without a Tmsa7 account, activation code or payment. The Android TV Downloader code is only for installation.
 

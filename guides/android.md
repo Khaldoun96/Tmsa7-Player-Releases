@@ -4,7 +4,7 @@
 
 1. On your phone or tablet, **[download the Android Mobile APK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android.apk)**.
 2. Tap the completed download, or open **Files → Downloads** and tap the APK.
-3. Choose **Install → Open**, then [add your first source](../SETUP.md).
+3. Choose **Install → Open**, then [connect your Jellyfin library](../SETUP.md#connect-jellyfin) or [add your IPTV service](../SETUP.md).
 
 <details>
 <summary><strong>Android asks for permission to install</strong></summary>

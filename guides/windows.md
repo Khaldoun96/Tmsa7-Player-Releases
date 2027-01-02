@@ -4,7 +4,7 @@
 
 1. **[Download Tmsa7 Player for Windows (.exe)](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-windows.exe)** on your PC.
 2. Close the player if it’s running. Open **Downloads** and double-click **Tmsa7-Player-windows.exe**. For a first installation, select your own Windows account. For an update, keep the previous installation scope.
-3. Open **Tmsa7 Player** from Start if it doesn’t open automatically. [Add a source or a local video folder](../SETUP.md).
+3. Open **Tmsa7 Player** from Start if it doesn’t open automatically. [Connect Jellyfin](../SETUP.md#connect-jellyfin), [add an IPTV service or open a local video folder](../SETUP.md).
 
 > This build uses a self-signed certificate. If Windows blocks it or warns about the publisher, stop and wait for a trusted build. Keep SmartScreen and Defender on.
 

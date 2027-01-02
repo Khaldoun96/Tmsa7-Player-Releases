@@ -1,5 +1,13 @@
 # Release notes
 
+## v2027.01.02-7 · Tmsa7 Player 3.0.2
+
+Connect your Jellyfin library, your IPTV service or both. Browse them together or keep them separate. No channels, media or subscriptions are included.
+
+- Settings now includes small Ko-fi and PayPal QR codes on all six platforms. On Windows and Android phones, you can also click or tap them.
+- The occasional coffee invitation offers both options in the app language. PayPal lets you choose the amount. The invitation is no more frequent than before.
+- The separate reminder switch is gone. Earlier opt-outs still apply on the same installation. Every feature remains free.
+
 ## v2027.01.02-6 · Tmsa7 Player 3.0.1
 
 Update your existing installation to keep your saved profiles. The new Home shortcut will appear the next time a newer version is available.

@@ -12,7 +12,7 @@ If a download fails, check your free space and connection. Select **Retry update
 
 ## Why is my library empty?
 
-The player includes no channels or subscriptions. Add your authorized source from the sign-in screen or choose **Settings → Add another account**. Use **Xtream** for a server address plus username and password, **M3U** for a playlist URL, or **Stalker / MAG** for portal details supplied by your provider.
+The player includes no channels, media or subscriptions. Add your authorized source from the sign-in screen or choose **Settings → Add another account**. For a home or shared media server, [connect Jellyfin](SETUP.md#connect-jellyfin). For IPTV, use **Xtream** for a server address plus username and password, **M3U** for a playlist URL, or **Stalker / MAG** for portal details supplied by your provider.
 
 ## Why does sign-in fail?
 

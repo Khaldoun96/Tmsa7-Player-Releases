@@ -1,6 +1,6 @@
 # Getting help
 
-Start with the [installation guides](README.md#downloads), [first launch](SETUP.md) or [troubleshooting](TROUBLESHOOTING.md). Check the [release notes](CHANGELOG.md) for known installation limits. For expired access, missing channels or account recovery, contact your provider privately.
+Start with the [installation guides](README.md#downloads), [connect a Jellyfin server](SETUP.md#connect-jellyfin) or [add an IPTV source](SETUP.md#choose-a-sign-in-method). For playback issues, see [troubleshooting](TROUBLESHOOTING.md). Check the [release notes](CHANGELOG.md) for known installation limits. For expired access, missing channels or account recovery, contact your IPTV provider or Jellyfin server administrator privately.
 
 **Suspected security problem?** Follow the [private reporting instructions](SECURITY.md). Keep vulnerability details out of public issues.
 
@@ -23,4 +23,4 @@ This is a fictional example. If you shared a secret by mistake, [replace the exp
 
 ## Support development
 
-[Buy Tmsa7 a coffee on Ko-fi](https://ko-fi.com/tmsa7player). PayPal is available at checkout. Contributions are optional and have no effect on features or support.
+[Buy me a coffee on Ko-fi](https://ko-fi.com/tmsa7player) or [choose your own amount on PayPal](https://www.paypal.com/paypalme/khaldoun96). You can also [scan a QR code with your phone](README.md#support-tmsa7). Contributions are optional and have no effect on features or support.

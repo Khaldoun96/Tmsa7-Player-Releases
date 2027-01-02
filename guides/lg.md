@@ -16,7 +16,7 @@
 - **Windows, macOS or Linux** — Open [webOS Dev Manager](https://github.com/webosbrew/dev-manager-desktop/releases). Add the TV in **Developer Mode** using its IP address and passphrase. Choose **Apps → Install** and select **Tmsa7-Player-lg.ipk**.
 - **Android phone** — Download the **Android APK** from [Aphanes releases](https://github.com/symonxdd/aphanes/releases) and open the app. Add the TV using its IP address and case-sensitive passphrase. Choose the option to install a local IPK and select **Tmsa7-Player-lg.ipk**. Restore any temporary installation permission on the phone.
 
-After installation, open **Tmsa7 Player** on the TV and [add your first source](../SETUP.md). You can disconnect the phone or computer.
+After installation, open **Tmsa7 Player** on the TV. [Connect your Jellyfin library](../SETUP.md#connect-jellyfin) or [add your IPTV service](../SETUP.md). You can disconnect the phone or computer.
 
 > **Keep the app installed.** Leave Developer Mode on. Check **Remain Session** and select **EXTEND** while online, before the timer runs out. LG can remove the app and saved profiles when the session ends.
 

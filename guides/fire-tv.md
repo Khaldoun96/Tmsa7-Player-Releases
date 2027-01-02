@@ -6,7 +6,7 @@ Check **Settings → My Fire TV → About**. Use this installer on **Fire OS 6 o
 
 1. Check the Amazon Appstore for **Send files to TV** by Yablio. If it’s available, install it on the TV and [on your phone](https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv). Use the same Wi-Fi.
 2. **[Download the Fire TV APK](https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-fire-tv.apk)** on your phone. Choose **Receive** on the TV and **Send** on the phone. Select the APK and the Fire TV.
-3. Open the received file on Fire TV and choose **Install → Open**. [Add your first source](../SETUP.md).
+3. Open the received file on Fire TV and choose **Install → Open**. [Connect your Jellyfin library](../SETUP.md#connect-jellyfin) or [add your IPTV service](../SETUP.md).
 
 If asked, allow installation for the receiving app only for this step. Restore the permission afterward.
 

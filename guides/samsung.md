@@ -30,7 +30,7 @@ Use [Apps2Samsung](https://apps2samsung.com/) on an Android phone or computer on
 3. **Connect.** Select your TV in Apps2Samsung. Check the model if several TVs appear. If it is missing, check that both devices are on the same home network and try **Add TV by IP** with the **TV’s IP**.
 4. **[Set the three switches below](#keep-your-accounts-when-updating)** in Apps2Samsung before installing.
 5. **Find Tmsa7 Player** in the Apps2Samsung catalog and select **Install**. Follow the Samsung sign-in prompt to create a signing certificate for your TV. Apps2Samsung can reuse it while it is valid and covers this TV. If the app is missing, use the [manual WGT option](#manual-wgt-installation).
-6. On the TV, open **Apps → Tmsa7 Player** and [add your own source](../SETUP.md). The player includes no channels or subscriptions.
+6. On the TV, open **Apps → Tmsa7 Player**. [Connect your Jellyfin library](../SETUP.md#connect-jellyfin) or [add your IPTV service](../SETUP.md). No channels, media or subscriptions are included.
 
 <details>
 <summary>Which device can I use?</summary>

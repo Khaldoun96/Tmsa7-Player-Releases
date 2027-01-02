@@ -1,10 +1,12 @@
 <p align="center"><picture>
   <source media="(max-width: 600px)" srcset="assets/compact.png">
-  <img src="assets/hero.png" width="100%" alt="Tmsa7 Player — browse live TV, movies and series on your TV, computer, phone or tablet">
+  <img src="assets/hero.png" width="100%" alt="Tmsa7 Player for IPTV and Jellyfin on your TV, computer, phone or tablet">
 </picture></p>
 
-<p align="center"><strong>Free on all six platforms.</strong><br>
-Watch your own IPTV and <a href="SETUP.md#connect-jellyfin">Jellyfin</a> libraries together or keep them separate.<br>Resume movies and series, download subtitles and adjust timing with <a href="SETUP.md#subtitles-and-timing">Auto-sync</a> or manual controls.</p>
+<p align="center"><strong>A free IPTV and Jellyfin player for six platforms.</strong><br>
+Connect your <a href="SETUP.md#connect-jellyfin">Jellyfin library</a>, your IPTV service or both. Browse them together or keep them separate.<br>
+Resume movies and series, download subtitles and adjust timing with <a href="SETUP.md#subtitles-and-timing">Auto-sync</a> or manual controls.<br>
+No channels, media or subscriptions are included.</p>
 
 <p align="center"><a href="SETUP.md">First launch</a> · <a href="TROUBLESHOOTING.md">Troubleshooting</a> · <a href="SUPPORT.md">Get help</a> · <a href="#support-tmsa7">☕ Support Tmsa7</a></p>
 
@@ -18,12 +20,12 @@ Samsung and LG require Developer Mode. Start with the guide for your TV.
 <table>
 <thead><tr><th align="left" width="365">Device</th><th width="242">Guide</th><th width="242">Get&nbsp;app</th></tr></thead>
 <tbody>
-<tr><td><strong>Samsung TV</strong><br>Tizen · 3.0.1</td><td align="center"><a href="guides/samsung.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Samsung TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt"><picture><source media="(max-width: 500px)" srcset="assets/wgt-small.png"><img src="assets/wgt.png" width="94" alt="Download Samsung TV WGT"></picture></a></td></tr>
-<tr><td><strong>LG TV</strong><br>webOS · 3.0.1</td><td align="center"><a href="guides/lg.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="LG TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-lg.ipk"><picture><source media="(max-width: 500px)" srcset="assets/ipk-small.png"><img src="assets/ipk.png" width="94" alt="Download LG TV IPK"></picture></a></td></tr>
-<tr><td><strong>Windows</strong><br>x64 · 3.0.1</td><td align="center"><a href="guides/windows.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Windows installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-windows.exe"><picture><source media="(max-width: 500px)" srcset="assets/exe-small.png"><img src="assets/exe.png" width="94" alt="Download Windows EXE"></picture></a></td></tr>
-<tr><td><strong>Android Mobile</strong><br>Touch · 3.0.1</td><td align="center"><a href="guides/android.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Android Mobile installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Android Mobile APK"></picture></a></td></tr>
-<tr><td><strong>Android TV</strong><br>Google TV · 3.0.1</td><td align="center"><a href="guides/android-tv.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Android TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android-tv.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Android TV APK"></picture></a></td></tr>
-<tr><td><strong>Fire TV</strong><br>Fire OS · 3.0.1</td><td align="center"><a href="guides/fire-tv.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Fire TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-fire-tv.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Fire TV APK"></picture></a></td></tr>
+<tr><td><strong>Samsung TV</strong><br>Tizen · 3.0.2</td><td align="center"><a href="guides/samsung.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Samsung TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-samsung.wgt"><picture><source media="(max-width: 500px)" srcset="assets/wgt-small.png"><img src="assets/wgt.png" width="94" alt="Download Samsung TV WGT"></picture></a></td></tr>
+<tr><td><strong>LG TV</strong><br>webOS · 3.0.2</td><td align="center"><a href="guides/lg.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="LG TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-lg.ipk"><picture><source media="(max-width: 500px)" srcset="assets/ipk-small.png"><img src="assets/ipk.png" width="94" alt="Download LG TV IPK"></picture></a></td></tr>
+<tr><td><strong>Windows</strong><br>x64 · 3.0.2</td><td align="center"><a href="guides/windows.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Windows installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-windows.exe"><picture><source media="(max-width: 500px)" srcset="assets/exe-small.png"><img src="assets/exe.png" width="94" alt="Download Windows EXE"></picture></a></td></tr>
+<tr><td><strong>Android Mobile</strong><br>Touch · 3.0.2</td><td align="center"><a href="guides/android.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Android Mobile installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Android Mobile APK"></picture></a></td></tr>
+<tr><td><strong>Android TV</strong><br>Google TV · 3.0.2</td><td align="center"><a href="guides/android-tv.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Android TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-android-tv.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Android TV APK"></picture></a></td></tr>
+<tr><td><strong>Fire TV</strong><br>Fire OS · 3.0.2</td><td align="center"><a href="guides/fire-tv.md"><picture><source media="(max-width: 500px)" srcset="assets/guide-small.png"><img src="assets/guide.png" width="94" alt="Fire TV installation guide"></picture></a></td><td align="center"><a href="https://github.com/Khaldoun96/Tmsa7-Player-Releases/releases/latest/download/Tmsa7-Player-fire-tv.apk"><picture><source media="(max-width: 500px)" srcset="assets/apk-small.png"><img src="assets/apk.png" width="94" alt="Download Fire TV APK"></picture></a></td></tr>
 </tbody>
 </table>
 
@@ -72,9 +74,18 @@ If you only see **On GitHub**, install the [latest version for your device](#dow
 
 ## Support Tmsa7
 
-Enjoying movie nights with Tmsa7? [**Buy me a coffee on Ko-fi ☕**](https://ko-fi.com/tmsa7player)
+Enjoying movie night? 🍿 [Buy me a coffee on Ko-fi ☕](https://ko-fi.com/tmsa7player) or [leave a tip of any size on PayPal](https://www.paypal.com/paypalme/khaldoun96).
 
-You can use PayPal at checkout. Every feature is free, whether you contribute or not. A bug report or a suggestion helps too.
+Your coffee helps me test updates on more devices. Every feature stays free. A bug report or a suggestion helps too.
+
+<details>
+<summary>Scan a QR code with your phone</summary>
+
+| [Ko-fi](https://ko-fi.com/tmsa7player) | [PayPal](https://www.paypal.com/paypalme/khaldoun96) |
+| :---: | :---: |
+| <img src="assets/support-kofi.png" alt="Ko-fi QR code for Tmsa7 Player" width="148"> | <img src="assets/support-paypal.png" alt="PayPal QR code for Tmsa7 Player" width="148"> |
+
+</details>
 
 ### Help
 

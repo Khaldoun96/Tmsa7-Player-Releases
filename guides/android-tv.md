@@ -9,7 +9,7 @@
 3. Wait for the GitHub download. The file is **Tmsa7-Player-android-tv.apk**. Cancel if you see a different app or a request for account details.
 4. Choose **Install** or, if you already have the player, **Update**. Then choose **Open**.
 
-The code downloads the latest TV edition. When the player opens, [add your own source](../SETUP.md). No activation code is needed.
+The code downloads the latest TV edition. When the player opens, [connect your Jellyfin library](../SETUP.md#connect-jellyfin) or [add your IPTV service](../SETUP.md). No activation code is needed.
 
 <details>
 <summary><strong>Android asks for permission to install</strong></summary>
