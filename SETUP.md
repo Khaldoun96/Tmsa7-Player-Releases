@@ -29,7 +29,7 @@ When you have one IPTV account and one Jellyfin account, their libraries can app
 
 ## Choose a movie
 
-Select a movie to open its details. Switch between matching IPTV and Jellyfin copies at the top. If a Jellyfin movie has several files, choose a version first. Availability of artwork, cast, audio, text tracks and quality controls depends on the source and device. A language preference applies when a matching track is available.
+Select a movie to open its details. Switch between matching IPTV and Jellyfin copies at the top. Use the small buttons below Play to change audio, subtitles and playback quality. If a Jellyfin movie has several files, choose a version first. Availability of artwork, cast, audio, text tracks and quality controls depends on the source and device. A language preference applies when a matching track is available.
 
 Choose **Play**, **Resume** or **Start over**. Changing the source keeps each copy’s progress separate. **Back** returns to the previous movie or list.
 
@@ -38,6 +38,8 @@ Choose **Play**, **Resume** or **Start over**. Changing the source keeps each co
 Open **Movies** or **Series** and choose **Continue Watching**. Open a saved movie and choose **Resume**, or select an episode to continue. After a completed episode, you may see the next episode when one is available. IPTV progress belongs to your profile on this device. Jellyfin can resume across devices signed into the same server account, subject to the server’s watch history settings. Keep the same installation and source. A title removed by your provider may disappear from the list. Live channels do not have a resume position.
 
 ## Subtitles and timing
+
+Downloaded subtitles move with the playback controls and return to their usual position when the controls hide. Use the timing controls only if you need to change when a line appears.
 
 Jellyfin text tracks can be selected on the movie page. Online searches in the player also show results from Jellyfin providers when the server allows it. A linked IPTV movie can use this search if the IMDb ID or the title and year match. Choosing an online result loads it in the player without adding a file to the server library.
 

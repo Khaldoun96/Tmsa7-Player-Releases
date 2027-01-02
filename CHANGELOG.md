@@ -1,5 +1,12 @@
 # Release notes
 
+## v2027.01.02-3 · Compact movie controls and smoother subtitles
+
+- Open a movie to find playback and track controls together. Switch between matching IPTV and Jellyfin copies at the top. Pick the version, audio, subtitles and quality from the small buttons below Play. Available options depend on the source and device.
+- Downloaded subtitles move with the playback controls and return to their resting position as the controls hide. Subtitle timing and manual offsets stay the same.
+- Save and Cancel sit side by side in playback settings. The new palette uses white actions, blue selection accents and red playback progress. TV home screens still use lightweight static artwork.
+- Where the next episode prompt appears, it has a dark background and a red countdown. TV remotes start on Play next. On Windows and phones, the actions stay neutral until you interact.
+
 ## v2027.01.02-2 · Jellyfin and movie details
 
 - Add a Jellyfin server with your account or Quick Connect. Browse movies and series alongside IPTV or keep each library separate. Live TV continues to use IPTV.
