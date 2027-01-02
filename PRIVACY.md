@@ -31,7 +31,7 @@ The player does not require a GitHub account. If you follow a link to a third-pa
 
 The GitHub editions can show a brief invitation to support the project after watching. Local counters and dates limit reminders to four in a rolling year, at least 90 days apart. Opening a support link from inside the player pauses reminders on that device for one year. Scanning a code with another device does not change the reminder schedule. If you disabled reminders in an earlier version, that preference stays in effect while the app retains its local data.
 
-The support links and QR codes in Settings and in the invitation are stored in the app. Opening a link or following a code takes you to [Ko-fi](https://ko-fi.com/tmsa7player) or [PayPal](https://www.paypal.com/paypalme/khaldoun96). These services handle the visit and any payment under their own privacy policies. Tmsa7 Player does not receive payment details or track whether you donated. All features are free.
+Support links are stored in the app. In Settings, Android Mobile shows two buttons and TV editions show QR codes. Opening a link or following a code takes you to [Ko-fi](https://ko-fi.com/tmsa7player) or [PayPal](https://www.paypal.com/paypalme/khaldoun96). These services handle the visit and any payment under their own privacy policies. Tmsa7 Player does not receive payment details or track whether you donated. All features are free.
 
 Tmsa7 maintains this project on GitHub. If you open an issue, GitHub publishes your account name, message and attachments. We use these reports to answer questions, reproduce problems and improve the player. Reports can remain visible after an issue closes. Other people can copy public content.
 

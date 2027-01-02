@@ -47,6 +47,8 @@ If you only see **On GitHub**, open the latest **Fire TV APK** from the link abo
 
 In **Movies** or **Series**, [Continue Watching](../SETUP.md#continue-watching) resumes immediately. **Watch History** opens details. For card actions, use **⋯ Options** beside Search, then choose a title with **OK**.
 
+During an episode, press **Down** to highlight an episode button. Use **Left** or **Right** to select Previous or Next, then press **OK**. **Back** leaves the selection. Outside this selection, **Left** and **Right** still seek.
+
 Press **Up** or **Menu** during a movie or episode to open subtitles. Pause on a long catalog title to give it more room.
 
 To download subtitles, search in your language. Try another source if a file is missing or the release name differs from yours. Results can include The Subtitle DB, OpenSubtitles, SubSense and Arabic Hub. Reopen the subtitle menu during dialogue to use [Auto-sync](../SETUP.md#subtitles-and-timing) or adjust the delay manually. If prompted, choose the line you just heard.

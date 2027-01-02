@@ -80,7 +80,7 @@ Search can return multiple editions of the same translation. Check the release n
 
 In **Settings → Playback & libraries**, change **Resume playback** or **Play next episode** with a tap, click or **OK**. With a remote, use **Left** or **Right** to move the switch. Blue means on and gray means off. Choose **Save** to keep changes for this profile, or **Cancel** to discard them.
 
-On Android Mobile, **Screen orientation** applies to this device across profiles. Browse either way and let Smart open videos in landscape, or choose another mode and save it. See [touch lock, mini player and background audio](guides/android.md#player-controls).
+On Android Mobile, **Screen orientation** applies to this device across profiles. Browse either way and let Smart open videos in landscape, or choose another mode and save it. See [touch lock, episode controls, mini player and Play in background](guides/android.md#player-controls).
 
 ## Manage profiles and updates
 

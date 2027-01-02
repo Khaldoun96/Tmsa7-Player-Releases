@@ -1,5 +1,16 @@
 # Release notes
 
+## v2027.01.02-10 · Tmsa7 Player 3.1.1
+
+**Tmsa7 Player 3.1.1** is available for Android Mobile, Android TV, Fire TV, Windows, Samsung and LG.
+
+- On Android Mobile, tap **Ko-fi** or **PayPal** in Settings to open the support page directly. Support is optional and every feature stays free.
+- Use **Previous episode** and **Next episode** on Android Mobile and Fire TV. The controls follow the series across seasons. On Fire TV, press **Down**, choose a direction and press **OK**.
+- On phones, double-tap the left or right side to skip ten seconds. The center stays clear for playback and episode controls. **Play in background** is in the **⋯** menu.
+- Player menus and subtitles use a dark, neutral style. Browsing and app settings keep their usual colors.
+
+Install the update over your current copy to keep your profiles. [Choose your device](https://github.com/Khaldoun96/Tmsa7-Player-Releases#downloads).
+
 ## v2027.01.02-9 · Android Mobile 3.1.0
 
 **Android Mobile 3.1.0** is the only new app in this release. Install it over your existing Android Mobile copy to keep your profiles.
