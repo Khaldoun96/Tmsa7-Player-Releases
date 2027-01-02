@@ -1,5 +1,15 @@
 # Release notes
 
+## v2027.01.02-6 · Tmsa7 Player 3.0.1
+
+Update your existing installation to keep your saved profiles. The new Home shortcut will appear the next time a newer version is available.
+
+- **Windows and Android phones** show download progress on Home. Choose **Install update** when you are ready. Standard Windows installations still install verified updates on normal exit by default.
+- **TVs** show a pending update in the Settings card. Open Settings and press **Up** from the first account to reach the update control.
+- **Android and Fire TV** retry automatic downloads after a network change. Automatic downloads wait for an unmetered connection. Confirm installation on your device.
+- A failed background check no longer cancels a verified Windows update in the current session.
+- The Back arrow has a simpler look with a generous tap target, keyboard focus and right-to-left support.
+
 ## v2027.01.02-5 · Tmsa7 Player 3.0.0
 
 One version number now covers all six devices. Update the copy you already use to keep your saved profiles.

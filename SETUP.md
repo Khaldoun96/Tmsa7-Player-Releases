@@ -75,12 +75,14 @@ In **Settings → Playback & libraries**, change **Resume playback** or **Play n
 
 Open **Settings** to switch, edit, remove or add a profile. Removing a local profile does not cancel your provider subscription. Keep your original access details in a safe place before uninstalling or resetting a device.
 
-Checks run automatically. To check now, open **Settings → Check for updates**. On a TV remote, move up from the first account to reach the button.
+Checks run in the background. After a successful check with no update, the next routine check is due in 12 hours. To check now, open **Settings → Check for updates**.
 
-- **Windows** installs verified updates on normal exit by default on standard installations from 2.18.23. You can also choose **Install update**.
-- **Android and Fire TV** prompt you to choose **Install update** after the download finishes.
-- **Samsung** — The button opens [TV-Store](guides/samsung.md#update-an-existing-copy) when available. Otherwise, use the QR download for an available update.
-- **LG** — Scan the QR code and [install the IPK](guides/lg.md#updates).
+From version 3.0.1, a pending update appears on Home. On Windows or an Android phone, use the shortcut beside the welcome message. On a TV, open the **Settings** card and press **Up** from the first account.
+
+- **Windows from GitHub** downloads updates in the background. Standard installations install verified updates on normal exit by default. Choose **Install update** to start now, or change the exit preference in Settings.
+- **Android phones, Android TV and Fire TV** download automatically on unmetered networks. Choose **Install update** and confirm the system prompt. On metered networks, choose **Download update** or wait for an unmetered connection.
+- **Samsung** opens [TV-Store](guides/samsung.md#update-an-existing-copy) when available. Otherwise, use the QR download for an available update.
+- **LG** shows a QR code. Scan it and [install the IPK](guides/lg.md#updates).
 - **Only see On GitHub?** [Install the current edition](README.md#downloads) over your existing copy to enable the newer update options.
 
 For network, playback or setup problems, see [Troubleshooting](TROUBLESHOOTING.md). Read [Privacy and your data](PRIVACY.md) before setting up a shared device.
